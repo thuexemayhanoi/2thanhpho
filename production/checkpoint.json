@@ -12,28 +12,46 @@
   "generated": 1000,
   "qaPass": 1000,
   "hold": 0,
-  "pushedVerified": 563,
-  "choFile": 437,
+  "pushedVerified": 1000,
+  "choFile": 0,
   "bsPlanned": 437,
   "bsGenerated": 437,
-  "episodesAudited": 250
+  "episodesAudited": 250,
+  "scenesQaPass": "24/24"
  },
  "batches": [
   {
-   "name": "563 goc",
+   "name": "AI001",
+   "assets": 71,
+   "status": "pushed",
+   "commit": "937555b9afef4d19af5f66660662a488892959af"
+  },
+  {
+   "name": "AI026+AI225",
+   "assets": 100,
+   "status": "pushed",
+   "commit": "09d84a6096bdd8c07ba0668a7a87ec6e0db73434"
+  },
+  {
+   "name": "563 goc hoan tat",
    "assets": 563,
-   "qaPass": 563,
    "status": "pushed",
    "commit": "2c63415badf699b41fe51fbd192caa26d10606db"
   },
   {
-   "name": "BS437 phan 3/3",
-   "assets": 76,
-   "status": "CHỜ FILE - pushing"
+   "name": "BS437 bo sung",
+   "assets": 437,
+   "status": "pushed",
+   "commit": "63d2ed0c9b3f57ec23adcec47af254440832ce49"
   }
  ],
  "queue": [
-  "clean clone verification"
+  "clean clone verification (final)"
  ],
- "continue": "node production/tools/generate.mjs && node production/tools/qa.mjs --previews"
+ "continue": "node production/tools/generate.mjs && node production/tools/qa.mjs --previews",
+ "qa": {
+  "min": 8,
+  "avg": 9.58,
+  "pass": "1000/1000"
+ }
 }
