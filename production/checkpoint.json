@@ -9,12 +9,12 @@
   "sourceAssets": 563,
   "episodes": 250,
   "scenes": 24,
-  "generated": 171,
-  "qaPass": 171,
+  "generated": 563,
+  "qaPass": 563,
   "hold": 0,
   "pushedVerified": 71,
   "choFile": 100,
-  "bsPlanned": 0
+  "bsPlanned": 437
  },
  "batches": [
   {
@@ -28,12 +28,19 @@
    "name": "AI026+AI225",
    "assets": 100,
    "qaPass": 100,
+   "status": "pushed",
+   "commit": "09d84a6096bdd8c07ba0668a7a87ec6e0db73434"
+  },
+  {
+   "name": "563 goc detail-pass part 1/4",
+   "assets": 33,
+   "qaPass": 33,
    "status": "CHỜ FILE - pushing"
   }
  ],
  "queue": [
-  "MO_RONG 392",
-  "BS supplement audit 250 episodes"
+  "BS0001-BS0437 supplement (250 episodes audited)",
+  "clean clone verification"
  ],
  "continue": "node production/tools/generate.mjs && node production/tools/qa.mjs --previews"
 }

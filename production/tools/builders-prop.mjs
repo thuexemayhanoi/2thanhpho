@@ -385,8 +385,19 @@ export function buildProp(asset){
       parts.push(P("frameStand","box",0,0.12,-0.1,0.6,0.2,0.4,"#6b4226"));}
   }
   else machine(parts,name,rnd,label);
-  // detail pass: rivets / trim so no asset is a bare primitive set
+  // detail pass: per-asset nameplate + emblem + accent lights (unique signature, studio tag)
   const bb=parts.reduce((a,p)=>Math.max(a,p.p[1]+p.s[1]/2),0);
-  parts.push(P("detailTrim","box",0,Math.max(0.06,bb*0.06),0.36,0.7,0.035,0.03,"#ffd23e",{metal:.55,emissive:.18}));
+  const dr=seeded(asset.id+"-detail");
+  const accent=PAL[Math.floor(dr()*PAL.length)], accent2=PAL[Math.floor(dr()*PAL.length)];
+  const plateY=0.16+dr()*0.22, plateX=(dr()-0.5)*0.24;
+  parts.push(P("nameplate","plane",plateX,plateY,0.44,0.52+dr()*0.16,0.15,0.02,"#fff8e6",
+    {label:asset.ten.slice(0,18),labelColor:"#22304a"}));
+  parts.push(P("nameplateFrame","box",plateX,plateY,0.425,0.58+dr()*0.16,0.2,0.015,accent,{metal:.45}));
+  parts.push(P("emblem","disc",-0.42+dr()*0.14,Math.min(bb-0.12,0.72+dr()*0.5),0.4,0.13+dr()*0.07,0.13+dr()*0.07,0.035,accent2,
+    {metal:.6,emissive:.45,label:asset.id.replace(/[0-9]/g,"")}));
+  for(let i=0;i<3;i++)parts.push(P("accentLight"+i,"sphere",-0.3+i*(0.24+dr()*0.1),0.34+dr()*0.5,0.42,
+    0.055+dr()*0.03,0.055+dr()*0.03,0.05,PAL[Math.floor(dr()*PAL.length)],{emissive:.9}));
+  parts.push(P("detailTrim","box",(dr()-0.5)*0.2,Math.max(0.06,bb*0.06),0.4,0.55+dr()*0.35,0.035,0.03,accent,{metal:.55,emissive:.25}));
+  parts.push(P("sideStripe","box",0.5+dr()*0.12,0.45+dr()*0.4,0.18,0.045,0.5+dr()*0.45,0.045,accent2,{emissive:.3}));
   return {parts,states,attach,kind};
 }
