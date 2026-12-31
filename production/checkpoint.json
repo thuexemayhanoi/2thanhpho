@@ -1,0 +1,8 @@
+{"project":"HAI THÀNH PHỐ AI","repo":"thuexemayhanoi/2thanhpho","branch":"main",
+ "baseCommit":"6d00d6c1f5aa24feee9d09daf232c719a6924c64","updated":"2026-12-31",
+ "scope":"assets only, no video production",
+ "counts":{"sourceAssets":563,"episodes":250,"scenes":24,"generated":71,"qaPass":71,"hold":0,
+   "pushedVerified":0,"choFile":71,"bsPlanned":0},
+ "batches":[{"name":"AI001","assets":71,"qaPass":71,"status":"CHỜ FILE - pushing"}],
+ "queue":["AI026 +50","AI225 +50","MO_RONG 392","BS supplement audit 250 episodes"],
+ "continue":"node production/tools/generate.mjs && node production/tools/qa.mjs --previews"}
