@@ -1,9 +1,10 @@
 // Generate asset files from production/source.jsonl (+ optional BS audit).
 // Usage: node production/tools/generate.mjs [--only AI001,AI026] [--bs path] [--limit N]
 import fs from "node:fs";import path from "node:path";import crypto from "node:crypto";
-import {CHAR,humanoid,dinosaur,bridgeActor} from "./builders-character.mjs";
+import {CHAR,humanoid,dinosaur,bridgeActor,P} from "./builders-character.mjs";
+import {seeded} from "./builders-prop.mjs";
 import {buildProp} from "./builders-prop.mjs";
-import {buildSetting} from "./builders-setting.mjs";
+import {buildSetting,buildGenericSetting} from "./builders-setting.mjs";
 import {buildMotion,buildExpression,buildFX,buildOverlay,buildAudio,VOICE_MAP} from "./builders-other.mjs";
 import {renderRecipe,wavBase64} from "../../engine/fx-audio.js";
 const ROOT=path.resolve(path.dirname(new URL(import.meta.url).pathname),"../..");
@@ -51,12 +52,25 @@ function voiceWav(gtId){
   const g=peak>0?0.72/peak:1;for(let i=0;i<outLen;i++)out[i]*=g;
   return {base64:wavBase64(out,outRate),presetDir:dir,sampleFile:file,rate:outRate,duration:outLen/outRate};
 }
+
+function detailParts(a,yBase=0.9){
+  const dr=seeded(a.id+"-detail");
+  const PAL=["#c96a2e","#37c8b4","#ffb15e","#7b5cff","#e23a6e","#3a6ea5","#57a773","#ffd23e"];
+  const c1=PAL[Math.floor(dr()*PAL.length)],c2=PAL[Math.floor(dr()*PAL.length)];
+  return [P("idBadge","disc",-0.34+dr()*0.16,yBase+dr()*0.55,0.42,0.12+dr()*0.08,0.12+dr()*0.08,0.035,c1,
+      {metal:.6,emissive:.5,label:a.id.replace(/[0-9]/g,"")}),
+    P("idPlate","plane",(dr()-0.5)*0.3,0.18+dr()*0.2,0.46,0.55+dr()*0.2,0.15,0.02,"#fff8e6",
+      {label:a.ten.slice(0,20),labelColor:"#22304a"}),
+    P("accentStripe","box",0.46+dr()*0.14,0.5+dr()*0.6,0.2,0.05,0.55+dr()*0.5,0.05,c2,{emissive:.35}),
+    P("accentOrb","sphere",-0.48+dr()*0.16,0.4+dr()*0.7,0.3,0.08+dr()*0.05,0.08+dr()*0.05,0.07,c2,{emissive:.9})];
+}
 function buildAsset(a){
   const base={id:a.id,name:a.ten,group:a.nhom,dot:a.dot,description:a.mota,related:a.lien_quan||"",
     source:a.nguon,episodes:a.taps||[],version:"1.0.0",
     ...(a.bs?{supplement:{episodes:a.bs.tap_canh,purpose:a.bs.cong_dung,whyExistingInsufficient:a.bs.ly_do_mau_cu_khong_dap_ung}}:{})};
   const pfx=prefix(a.id);
-  if(pfx==="NV"||pfx==="VT"){
+  const bsGroup=a.bs?a.nhom:null;
+  if(pfx==="NV"||pfx==="VT"||bsGroup==="Nhân vật/Vai"){
     let built;
     if(a.id==="NV13")built=bridgeActor();
     else if(a.id==="VT08")built=dinosaur();
@@ -68,7 +82,7 @@ function buildAsset(a){
         ["#37c8b4","#ffb15e","#7b5cff","#e23a6e","#3a6ea5"][rnd%5],["#ffd23e","#37c8b4","#ff8fab"][rnd%3],
         /nửa đêm|phản diện|quỷ|hắc|dạ|hỏa|lão/i.test(a.ten+" "+a.mota)?"Nửa Đêm":"Bình Minh",
         /phản diện|quỷ|ác/i.test(a.ten+" "+a.mota)?["villain","claws"]:["armor"]]);}
-    return {...base,kind:"character",city:built.city,height:built.height,parts:built.parts,
+    return {...base,kind:"character",city:built.city,height:built.height,parts:[...built.parts,...detailParts(a,built.height*0.55)],
       rig:{joints:["root","spine","chest","neck","head","jaw","brow.L","brow.R","eyelid.L","eyelid.R",
         "shoulder.L","elbow.L","wrist.L","shoulder.R","elbow.R","wrist.R","hip.L","knee.L","ankle.L","hip.R","knee.R","ankle.R"],
         morphs:["browUp","browDown","eyelid","eyeWide","mouthSmile","mouthOpen","mouthFrown","cheek","noseWrinkle","headTilt"],
@@ -77,18 +91,22 @@ function buildAsset(a){
       states:["idle","talk","blink","comedyPose"],extras:built.extras,
       views:["front","threeQuarter","side","back"],scale:"meters, origin at ground between feet, facing +Z"};
   }
-  if(pfx==="BM"||pfx==="NĐ"||a.id==="C01"){
-    const s=buildSetting(a);
-    return {...base,kind:"setting",city:s.city,parts:s.parts,slots:s.slots,cameras:s.cameras,
+  if(pfx==="BM"||pfx==="NĐ"||a.id==="C01"||bsGroup==="Bối cảnh"){
+    const s=bsGroup==="Bối cảnh"?buildGenericSetting(a):buildSetting(a);
+    return {...base,kind:"setting",city:s.city,parts:[...s.parts,...detailParts(a,1.6)],slots:s.slots,cameras:s.cameras,
       lights:s.lights,layers:s.layers,states:["day","night","action"],scale:"meters"};
   }
-  if(pfx==="CD")return {...base,kind:"motion",city:"Chung",...buildMotion(a)};
-  if(pfx==="BC")return {...base,kind:"expression",city:"Chung",...buildExpression(a)};
-  if(pfx==="FX")return {...base,kind:"fx",city:"Chung",...buildFX(a)};
-  if(pfx==="KD")return {...base,kind:"overlay",city:"Chung",...buildOverlay(a)};
-  if(pfx==="AT"){const au=buildAudio(a);const samples=renderRecipe(au.recipe,au.sampleRate);
+  if(pfx==="CD"||bsGroup==="Chuyển động")return {...base,kind:"motion",city:"Chung",...buildMotion(a)};
+  if(pfx==="BC"||bsGroup==="Biểu cảm")return {...base,kind:"expression",city:"Chung",...buildExpression(a)};
+  if(pfx==="FX"||bsGroup==="Kỹ xảo")return {...base,kind:"fx",city:"Chung",...buildFX(a)};
+  if(pfx==="KD"||bsGroup==="Mẫu dựng")return {...base,kind:"overlay",city:"Chung",...buildOverlay(a)};
+  if(pfx==="AT"||bsGroup==="Âm thanh"){const au=buildAudio(a);const samples=renderRecipe(au.recipe,au.sampleRate);
     return {...base,kind:"audio",city:"Chung",...au,wavBase64:wavBase64(samples,au.sampleRate)};}
-  if(pfx==="GT"){const v=VOICE_MAP[a.id]||{preset:1,pitch:0,tempo:1,phrase:"Hai thành phố, một cây cầu.",role:a.ten};
+  if(pfx==="GT"||bsGroup==="Giọng"){
+    const h=a.id.split("").reduce((x,c)=>x+c.charCodeAt(0),0);
+    const v=VOICE_MAP[a.id]||{preset:(h%25)+1,pitch:(h%13)-6,tempo:0.9+(h%5)*0.05,
+      phrase:"Nghe tôi nói này, chuyện ở hai thành phố chưa xong đâu.",role:a.ten};
+    if(bsGroup==="Giọng"&&!VOICE_MAP[a.id])VOICE_MAP[a.id]=v;
     const vw=voiceWav(a.id);
     return {...base,kind:"voice",city:"Chung",
       profile:{role:v.role,engine:"VieNeu-TTS v3 Turbo (Apache-2.0)",presetIndex:v.preset,

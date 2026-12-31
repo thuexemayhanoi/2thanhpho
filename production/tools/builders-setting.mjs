@@ -225,3 +225,54 @@ export function buildSetting(asset){
     {name:"lowHero",position:[-3.2,0.7,5.4],lookAt:[0,1.7,0],fov:38}];
   return {parts,city,slots,cameras,lights,layers:{background:"backWall/sky",mid:"slots",foreground:"fgLeft/fgRight"}};
 }
+
+export function buildGenericSetting(asset){
+  const parts=[];const name=(asset.ten+" "+(asset.mota||"")).toLowerCase();
+  const dark=/nửa đêm|tháp tím|hắc ước|quỷ bút|dạ hồn|hỏa nanh|lão nuốt|ma |hồn|đêm|tím/.test(name);
+  const city=dark?"Nửa Đêm":"Bình Minh";
+  const pal=dark?{wall:"#3a2758",floor:"#2c2140",accent:"#9b5cff"}:{wall:"#f7ead0",floor:"#d9b98a",accent:"#37c8b4"};
+  room(parts,{w:8.5,h:3.8,d:5.5,...pal,...(/nhà|lễ đường|trường|mẫu giáo/.test(name)?{roof:dark?"#4a2566":"#e07840"}:{})});
+  window_(parts,-2.6,2.2,-2.68,1.35,1.6,dark?"#ffb15e":"#bfe8ff");
+  window_(parts,2.6,2.2,-2.68,1.35,1.6,dark?"#c9b8ff":"#fff3b0");
+  parts.push(P("setSign","plane",0,3.35,-2.62,4.4,0.55,0.05,dark?"#2c1030":"#2a4256",
+    {label:asset.ten.slice(0,34),labelColor:dark?"#ffe9b0":"#fff3b0"}));
+  tableSet(parts,-1.6,-0.7,dark?"#3a2a4a":"#8a5a3b");
+  shelf(parts,3.35,1.35,-2.15,1.25,4,dark?["#9b5cff","#ffb15e","#5b2a86","#c9202e"]:["#e23a3a","#37c8b4","#ffd23e","#ff8fab"]);
+  // themed hero set piece by keyword
+  const hero=(label,c)=>{parts.push(P("heroBase","box",1.55,0.5,-1.5,1.7,1.0,1.1,c,{metal:.3}));
+    parts.push(P("heroTop","sphere",1.55,1.45,-1.5,0.95,0.85,0.85,c,{emissive:.35}));
+    parts.push(P("heroSign","plane",1.55,0.62,-0.92,1.35,0.42,0.04,"#fff8e6",{label}));};
+  if(/bệnh viện|phòng khám|siêu âm/.test(name)){parts.push(P("examBed","box",1.4,0.72,-1.4,2.5,0.5,1.1,"#e8f4f2"));
+    parts.push(P("examPillow","capsule",0.45,1.05,-1.4,0.55,0.22,0.8,"#ffffff"));
+    parts.push(P("crossSign","plane",1.4,2.5,-2.6,0.85,0.85,0.05,"#ffffff",{label:"✚",labelColor:"#e23a3a"}));}
+  else if(/ngân hàng|siêu thị|chợ|quán|gara|bưu điện/.test(name)){hero("₫","#ffb15e");
+    for(let i=0;i<6;i++)parts.push(P("coinStack"+i,"disc",0.9+i*0.24,1.06,-1.15,0.2,0.05,0.2,"#ffd23e",{metal:.85}));}
+  else if(/trường|mẫu giáo|phòng thi|hội trường/.test(name)){parts.push(P("board","box",0,2.0,-2.66,3.6,1.45,0.1,"#2e5a45"));
+    parts.push(P("boardText","plane",0,2.0,-2.59,3.3,1.2,0.03,"#356b52",{label:"HAI THÀNH PHỐ",labelColor:"#ffffff"}));}
+  else if(/hồ|sông|biển|bến|cầu/.test(name)){parts.push(P("water","box",0,0.06,1.9,8.5,0.1,1.7,"#37b6c8",{emissive:.3}));
+    for(let i=0;i<6;i++)parts.push(P("wave"+i,"capsule",-3.2+i*1.3,0.16,1.9,0.8,0.13,0.28,"#bfe8ff",{opacity:.75}));
+    parts.push(P("miniBridge","box",0,0.55,1.9,4.6,0.24,0.9,"#f4f1e6"));}
+  else if(/xưởng|mỏ|kho|gara|phòng máy/.test(name)){hero("⚙","#4a5266");
+    parts.push(P("conveyor","box",-0.6,0.55,1.15,4.8,0.3,1.0,"#4a3570",{metal:.55}));
+    for(let i=0;i<8;i++)parts.push(P("roller"+i,"cylinder",-2.6+i*0.58,0.74,1.15,0.15,0.9,0.15,"#9aa7b4",{metal:.7,r:[1.57,0,0]}));}
+  else if(/vũ trụ|sao|mặt trăng|phi thuyền|ngoài hành tinh/.test(name)){
+    for(let i=0;i<18;i++)parts.push(P("setStar"+i,"sphere",-3.6+(i*37%72)/10,1.6+(i*13%20)/10,-2.45,0.07,0.07,0.07,"#fff3b0",{emissive:1}));
+    parts.push(P("setPlanet","sphere",2.3,2.35,-2.2,0.95,0.95,0.95,"#ff9d76",{emissive:.4}));
+    parts.push(P("setPlanetRing","torus",2.3,2.35,-2.2,1.5,0.5,0.08,"#ffd23e",{r:[1.15,0,0.2],metal:.5}));}
+  else if(/lễ đường|cưới|tiệc|sân khấu|hội/.test(name)){
+    for(const sx of[-1.7,1.7])parts.push(P("archPost"+sx,"box",sx,1.25,-1.7,0.2,2.5,0.24,"#57a773"));
+    parts.push(P("archTop","torus",0,2.35,-1.7,3.5,1.5,0.16,"#2e7d4f"));
+    for(let i=0;i<11;i++){const a=i/10*Math.PI;parts.push(P("archFlower"+i,"sphere",Math.cos(a)*1.75,1.6+Math.sin(a)*1.15,-1.55,0.2,0.2,0.16,["#ff8fab","#ffd23e","#37c8b4"][i%3],{emissive:.4}));}}
+  else hero(asset.ten.split(" ")[0],"#37c8b4");
+  for(let i=0;i<6;i++)parts.push(P("setLamp"+i,"sphere",-3.4+i*1.36,3.15,-0.9,0.13,0.15,0.13,dark?"#ffb15e":"#fff3b0",{emissive:1}));
+  parts.push(P("fgLeft","capsule",-3.9,0.75,2.6,0.55,1.6,0.5,dark?"#241b33":"#cfe0c8",{opacity:.92}));
+  parts.push(P("fgRight","capsule",3.9,0.65,2.6,0.48,1.35,0.45,dark?"#2c2140":"#e6d9bd",{opacity:.92}));
+  return {parts,city,slots:[[-1.5,0,0.7],[0,0,1.0],[1.5,0,0.7]],
+    cameras:[{name:"wide",position:[0,2.2,9.5],lookAt:[0,1.3,0],fov:42},
+      {name:"close",position:[2.6,1.8,4.6],lookAt:[0,1.35,0],fov:34},
+      {name:"lowHero",position:[-3.2,0.7,5.4],lookAt:[0,1.7,0],fov:38}],
+    lights:[{name:"key",type:"directional",color:dark?"#ffb15e":"#fff1cf",intensity:1.25,position:[4,6,5]},
+      {name:"rim",type:"directional",color:dark?"#9b5cff":"#37c8b4",intensity:0.8,position:[-5,4,-4]},
+      {name:"fill",type:"ambient",color:"#ffffff",intensity:0.42,position:[0,3,6]}],
+    layers:{background:"backWall/sky",mid:"slots",foreground:"fgLeft/fgRight"}};
+}

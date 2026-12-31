@@ -9,37 +9,30 @@
   "sourceAssets": 563,
   "episodes": 250,
   "scenes": 24,
-  "generated": 563,
-  "qaPass": 563,
+  "generated": 1000,
+  "qaPass": 1000,
   "hold": 0,
-  "pushedVerified": 71,
-  "choFile": 100,
-  "bsPlanned": 437
+  "pushedVerified": 563,
+  "choFile": 437,
+  "bsPlanned": 437,
+  "bsGenerated": 437,
+  "episodesAudited": 250
  },
  "batches": [
   {
-   "name": "AI001",
-   "assets": 71,
-   "qaPass": 71,
+   "name": "563 goc",
+   "assets": 563,
+   "qaPass": 563,
    "status": "pushed",
-   "commit": "937555b9afef4d19af5f66660662a488892959af"
+   "commit": "2c63415badf699b41fe51fbd192caa26d10606db"
   },
   {
-   "name": "AI026+AI225",
-   "assets": 100,
-   "qaPass": 100,
-   "status": "pushed",
-   "commit": "09d84a6096bdd8c07ba0668a7a87ec6e0db73434"
-  },
-  {
-   "name": "563 goc detail-pass part 4/4",
-   "assets": 31,
-   "qaPass": 31,
+   "name": "BS437 phan 1/3",
+   "assets": 380,
    "status": "CHỜ FILE - pushing"
   }
  ],
  "queue": [
-  "BS0001-BS0437 supplement (250 episodes audited)",
   "clean clone verification"
  ],
  "continue": "node production/tools/generate.mjs && node production/tools/qa.mjs --previews"

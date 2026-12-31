@@ -136,7 +136,13 @@ const SEQ=[
 ];
 export function buildMotion(asset){
   const name=asset.ten.toLowerCase();
-  const found=SEQ.find(([re])=>re.test(name))||[/x/,["neutral","reachR","neutral","reachL"],2.2,true];
+  let found=SEQ.find(([re])=>re.test(name));
+  if(!found){const h=asset.id.split("").reduce((a,c)=>a+c.charCodeAt(0),0);
+    const pools=[["crouch","jump","land","armsUp"],["guard","punch","guard","kick"],
+      ["sneak","stepL","sneak","stepR"],["holdBoth","toss","catch","laugh"],
+      ["reachL","pull","reachR","pull"],["clapOut","clapIn","armsUp","clapIn"],
+      ["float","armsUp","float","mirror"],["bow","pointR","bow","neutral"]];
+    found=[/x/,pools[h%pools.length],2.0+(h%5)*0.25,h%2===0];}
   const [,seq,duration,loop]=found;
   const tracks={};
   seq.forEach((poseName,i)=>{
@@ -182,7 +188,17 @@ const EXPR={
  "Mơ màng":{eyelid:.55,mouthSmile:.45,browUp:.3,headTilt:.3,cheek:.35},
  "Nín cười":{mouthSmile:.9,cheek:1,eyelid:.6,browUp:.4,noseWrinkle:.3}};
 export function buildExpression(asset){
-  const target=EXPR[asset.ten]||{mouthSmile:.5,browUp:.3};
+  let target=EXPR[asset.ten];
+  if(!target){const n=asset.ten.toLowerCase();target={};
+    if(/cười|vui|trái tim|long lanh/.test(n)){target.mouthSmile=.9;target.cheek=.85;}
+    if(/ngượng|đỏ/.test(n)){target.cheek=1;target.browUp=.5;target.headTilt=.25;}
+    if(/sợ|tái|hóa đơn|giá/.test(n)){target.eyeWide=.9;target.browUp=.85;target.mouthOpen=.6;}
+    if(/nghi|một lông mày|tính toán|đảo/.test(n)){target.browDown=.7;target.eyelid=.5;target.headTilt=.35;}
+    if(/nghiến|nhịn/.test(n)){target.browDown=.8;target.mouthFrown=.55;target.cheek=.7;target.noseWrinkle=.5;}
+    if(/ngáp|mệt|đơ/.test(n)){target.eyelid=.85;target.mouthOpen=.55;target.headTilt=.2;}
+    if(/chữ o|ngạc|miệng chữ a/.test(n)){target.eyeWide=1;target.mouthOpen=.9;target.browUp=1;}
+    if(/đồng xu|tham/.test(n)){target.mouthSmile=.75;target.eyelid=.45;target.browDown=.4;}
+    if(!Object.keys(target).length)target={mouthSmile:.55,browUp:.35,cheek:.4};}
   const morphs={browUp:0,browDown:0,eyelid:.12,eyeWide:0,mouthSmile:0,mouthOpen:0,
     mouthFrown:0,cheek:0,noseWrinkle:0,headTilt:0,...target};
   const timeline={};
