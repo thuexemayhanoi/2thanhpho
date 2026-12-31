@@ -36,7 +36,7 @@ export function drawList(asset,w=640,h=480,view={yaw:-0.42,pitch:0.32}){
       items.push({t:"poly",pts:[[cx,cy2-sy/2],[cx+sx/2,cy2+sy/2],[cx-sx/2,cy2+sy/2]],c:shade(c,1.02),op,rot,cx,cy:cy2});
       items.push({t:"poly",pts:[[cx,cy2-sy/2],[cx+sx/2,cy2+sy/2],[cx,cy2+sy/2]],c:shade(c,.78),op,rot,cx,cy:cy2});
     }else if(p.shape==="torus"||p.shape==="ring"){
-      items.push({t:"ring",x:cx,y:cy2,rx:sx/2,ry:sy/2,lw:Math.max(2,sz*.22),c:shade(c,1.05),op,rot});
+      items.push({t:"ring",x:cx,y:cy2,rx:sx/2,ry:sy/2,lw:Math.max(3,sz*.34),c:shade(c,1.05),op,rot});
     }else if(p.shape==="plane"){
       const d=sz*.28; items.push({t:"poly",pts:[[cx-sx/2+d,cy2-sy/2],[cx+sx/2+d,cy2-sy/2],[cx+sx/2-d,cy2+sy/2],[cx-sx/2-d,cy2+sy/2]],c,op,rot,cx,cy:cy2});
     }else{ // box and others: front + top + side

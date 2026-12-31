@@ -103,7 +103,8 @@ function food(parts,name,rnd){
 function machine(parts,name,rnd,label){
   const c=PAL[Math.floor(rnd()*PAL.length)];
   base(parts,"#4a5266");
-  parts.push(P("body","box",0,0.68,0,0.95,1.05,0.72,c,{metal:.3,rough:.4}));
+  const bw=0.88+(name.length%5)*0.045,bh=0.95+(name.length%4)*0.07;
+  parts.push(P("body","box",0,0.68,0,bw,bh,0.72,c,{metal:.3,rough:.4}));
   parts.push(P("bodyTrim","box",0,1.24,0,1.0,0.1,0.76,"#2a2430"));
   screen(parts,0,0.92,0.37,0.62,0.42,label);
   dials(parts,0.52,0.38,3,rnd);buttons(parts,0.3,0.38,4);
@@ -135,6 +136,26 @@ export function buildProp(asset){
   else if(has(/quái vật|miệng biết cãi|miệng máy/))creature(parts,"monster",rnd);
   else if(has(/lính giấy/))creature(parts,"soldier",rnd);
   else if(has(/robot/))creature(parts,"robot",rnd);
+  else if(has(/quân cờ/)){base(parts,"#6b4226");
+    parts.push(P("chessBase","cylinder",0,0.22,0,0.62,0.22,0.62,"#2a2430"));
+    parts.push(P("chessBody","cone",0,0.68,0,0.5,0.72,0.5,"#f4f1e6"));
+    parts.push(P("chessCollar","torus",0,0.92,0,0.36,0.14,0.1,"#ffd23e",{metal:.6,r:[1.35,0,0]}));
+    parts.push(P("chessHead","sphere",0,1.22,0,0.34,0.36,0.34,"#f4f1e6"));
+    parts.push(P("chessCrossV","box",0,1.52,0,0.07,0.3,0.07,"#ffd23e",{metal:.7}));
+    parts.push(P("chessCrossH","box",0,1.56,0,0.22,0.07,0.07,"#ffd23e",{metal:.7}));
+    for(let i=0;i<4;i++)for(let j=0;j<4;j++)parts.push(P(`boardSq${i}.${j}`,"box",-0.57+i*0.38,0.13,-0.57+j*0.38,0.36,0.04,0.36,(i+j)%2?"#2a2430":"#f4f1e6"));
+    parts.push(P("blackPawnBase","cylinder",0.52,0.24,0.42,0.34,0.16,0.34,"#17110d"));
+    parts.push(P("blackPawnBody","cone",0.52,0.55,0.42,0.3,0.48,0.3,"#2a2430"));
+    parts.push(P("blackPawnHead","sphere",0.52,0.9,0.42,0.24,0.26,0.24,"#17110d"));}
+  else if(has(/chiếu ngồi|chiếu/)){parts.push(P("mat","box",0,0.06,0,1.7,0.07,1.15,"#e0c184"));
+    for(let i=0;i<9;i++)parts.push(P("matWeave"+i,"box",-0.76+i*0.19,0.105,0,0.09,0.025,1.12,i%2?"#c9a35e":"#f0d9a0"));
+    for(let i=0;i<5;i++)parts.push(P("matStripe"+i,"box",0,0.11,-0.46+i*0.23,1.68,0.02,0.07,i%2?"#c93a3a":"#37c8b4"));
+    parts.push(P("matRoll","cylinder",0.92,0.16,0,0.24,1.12,0.24,"#e0c184",{r:[1.57,0,0]}));}
+  else if(has(/đĩa tiệc|đĩa/)){base(parts,"#d9c9a8");
+    parts.push(P("plate","disc",0,0.22,0,1.15,0.1,1.15,"#ffffff"));
+    parts.push(P("plateRim","ring",0,0.27,0,1.12,1.12,0.06,"#ffd23e",{metal:.5,r:[1.57,0,0]}));
+    parts.push(P("plateWell","disc",0,0.28,0,0.78,0.05,0.78,"#f2ead8"));
+    for(let i=0;i<6;i++){const a=i/6*6.28;parts.push(P("partyBite"+i,"sphere",Math.cos(a)*0.3,0.4,Math.sin(a)*0.3,0.17,0.15,0.17,PAL[i]));}}
   else if(has(/bánh|phở|súp|mì|nồi|lẩu|chảo|ấm trà|kem|kẹo|dưa hấu|sầu riêng|trứng|đĩa gà|thực đơn|buffet|xúc xích|tô |cơm|gia vị|hộp cơm|bộ đồ ăn|bát/))food(parts,name,rnd);
   else if(has(/xe máy/)){ // motorbike with two clocks (DC05)
     for(const x of[-0.55,0.55]){parts.push(P("wheel"+x,"torus",x,0.34,0,0.62,0.62,0.16,"#20242c"));
@@ -166,7 +187,7 @@ export function buildProp(asset){
     for(const sx of[-1,1])parts.push(P("clothDrape"+sx,"plane",sx*0.76,0.52,0,0.95,0.55,0.03,"#ffb3c8",{r:[0,1.57,0]}));
     for(let i=0;i<7;i++)parts.push(P("lace"+i,"sphere",-0.66+i*0.22,0.26,0.5,0.09,0.09,0.05,"#ffffff"));
     parts.push(P("clothStripe","box",0,0.85,0,1.5,0.03,0.18,"#e23a3a"));}
-  else if(has(/bàn|ghế|bục|khán đài|quầy|kệ|tủ|giường|chiếu|thảm|băng|đường đua|sân|vạch/)){
+  else if(has(/bàn|ghế|bục|khán đài|quầy|kệ|tủ|giường|chiếu|thảm|đường đua|sân|vạch/)){
     const c=has(/mạ vàng|vàng/)?"#ffd23e":has(/nhựa/)?"#e23a3a":"#8a5a3b";
     if(has(/ghế|bục/)){legs(parts,0.55,0.5,c);parts.push(P("seat","box",0,0.55,0,0.68,0.09,0.6,c,{metal:has(/vàng/)?0.65:0.05}));
       parts.push(P("backrest","box",0,0.95,-0.28,0.68,0.75,0.08,c));
@@ -219,10 +240,10 @@ export function buildProp(asset){
         parts.push(P("shoeToe"+s,"sphere",s*0.26,0.13,0.34,0.26,0.18,0.24,c));
         parts.push(P("sole"+s,"box",s*0.26,0.035,0.06,0.28,0.07,0.68,"#f4f1e6"));
         for(let i=0;i<3;i++)parts.push(P(`lace${s}.${i}`,"box",s*0.26,0.26,-0.05+i*0.13,0.2,0.03,0.05,"#ffffff"));}}
-    else if(has(/mũ/)){parts.push(P("hatDome","sphere",0,0.5,0,0.72,0.55,0.72,PAL[Math.floor(rnd()*6)]));
+    else if(has(/mũ/)){parts.push(P("hatDome","sphere",0,0.52,0,0.66,0.5,0.66,PAL[Math.floor(rnd()*6)]));
       parts.push(P("hatBrim","disc",0,0.34,0.08,0.95,0.07,0.9,PAL[Math.floor(rnd()*6)]));
       parts.push(P("hatBand","cylinder",0,0.42,0,0.74,0.14,0.74,"#2a2430"));
-      if(has(/chỉnh năm|bảo hiểm/))screen(parts,0,0.58,0.37,0.34,0.2,"2045");
+      if(has(/chỉnh năm|bảo hiểm/))screen(parts,0,0.55,0.34,0.3,0.17,"2045");
       if(has(/thị trưởng/))parts.push(P("hatGem","sphere",0,0.86,0.15,0.13,0.13,0.1,"#ffd23e",{metal:.8,emissive:.5}));}
     else{ // garment on stand
       parts.push(P("stand","cylinder",0,0.55,0,0.05,1.1,0.05,"#4a5266",{metal:.6}));
@@ -281,8 +302,11 @@ export function buildProp(asset){
       parts.push(P("bookTitle","plane",0,0.66,0.09,0.5,0.3,0.02,"#ffffff",{label:asset.ten.split(" ")[0]}));
       parts.push(P("bookmark","plane",0.2,0.22,0.06,0.07,0.4,0.01,"#e23a3a"));}
     else if(has(/máy bay giấy|hạc giấy/)){parts.push(P("planeBody","prism",0,0.55,0,0.3,0.22,1.05,"#ffffff",{r:[0,0,0]}));
-      for(const s of[-1,1])parts.push(P("wing"+s,"plane",s*0.42,0.62,-0.08,0.72,0.05,0.62,"#f2ead8",{r:[0,0,s*0.28]}));
+      for(const s of[-1,1])parts.push(P("wing"+s,"plane",s*0.42,0.62,-0.08,0.78,0.34,0.62,"#f2ead8",{r:[0,0,s*0.28]}));
       parts.push(P("planeStripe","box",0,0.6,0.2,0.08,0.05,0.6,"#e23a3a"));}
+    else if(has(/đơn tách hộ/)){paper(parts,0.62,0.86,"TÁCH HỘ","#fff8e6");
+      parts.push(P("footprint","sphere",0.12,0.3,0.04,0.16,0.26,0.03,"#8a5a3b",{r:[0,0,0.3]}));
+      for(let i=0;i<4;i++)parts.push(P("toePrint"+i,"sphere",0.02+i*0.07,0.48,0.04,0.05,0.06,0.03,"#8a5a3b"));}
     else paper(parts,has(/ảnh/)?0.72:has(/thiệp/)?0.66:0.58,has(/ảnh/)?0.55:has(/thiệp/)?0.48:0.78,
       has(/ảnh/)?"♥":has(/vé/)?"AI-250":has(/thiệp/)?"♥ ♥":"§",
       has(/lì xì/)?"#e23a3a":has(/thiệp/)?"#ffd9e8":"#f7ead0");

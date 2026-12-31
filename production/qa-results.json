@@ -226,6 +226,359 @@
   "status": "PASS"
  },
  {
+  "id": "AT09",
+  "name": "Cửa cuốn",
+  "group": "Âm thanh",
+  "kind": "audio",
+  "dot": "AI026",
+  "episodes": [
+   26
+  ],
+  "path": "assets/AT/AT09.js",
+  "size": 106699,
+  "sha256": "070364c69a9e624be31401eb5ef2b50920ee188cbc9206227f0a0be9bdd10e4a",
+  "qa": 9.5,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 1.5
+  },
+  "metrics": {
+   "rate": 22050,
+   "bits": 16,
+   "duration": 1.8,
+   "peak": 0.546783447265625,
+   "rms": 0.10211570523781296,
+   "clipRatio": 0,
+   "zcr": 0.163517258755354
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "AT10",
+  "name": "Nổ máy xe",
+  "group": "Âm thanh",
+  "kind": "audio",
+  "dot": "AI026",
+  "episodes": [
+   26
+  ],
+  "path": "assets/AT/AT10.js",
+  "size": 130212,
+  "sha256": "bef5d21d31396bb8bf19a12ed9a5bf65e916902003044250ff71693411853ba3",
+  "qa": 9.5,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 1.5
+  },
+  "metrics": {
+   "rate": 22050,
+   "bits": 16,
+   "duration": 2.2,
+   "peak": 0.546783447265625,
+   "rms": 0.16170034920608517,
+   "clipRatio": 0,
+   "zcr": 0.09064110492681922
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "AT11",
+  "name": "Xoáy thời gian",
+  "group": "Âm thanh",
+  "kind": "audio",
+  "dot": "AI026",
+  "episodes": [
+   26
+  ],
+  "path": "assets/AT/AT11.js",
+  "size": 77287,
+  "sha256": "84dbe5376626b3a11f27c2576b7a9cf0c47191f0cefaea066a6284f7dcb07fe8",
+  "qa": 9.5,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 1.5
+  },
+  "metrics": {
+   "rate": 22050,
+   "bits": 16,
+   "duration": 1.3,
+   "peak": 0.546783447265625,
+   "rms": 0.16854569215974047,
+   "clipRatio": 0,
+   "zcr": 0.22522239665096808
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "AT12",
+  "name": "Lật lịch",
+  "group": "Âm thanh",
+  "kind": "audio",
+  "dot": "AI026",
+  "episodes": [
+   26
+  ],
+  "path": "assets/AT/AT12.js",
+  "size": 83203,
+  "sha256": "8657a65296927f1001d80e2e21e22d5413b68b01f6eff394c3214b7b17215f80",
+  "qa": 9.5,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 1.5
+  },
+  "metrics": {
+   "rate": 22050,
+   "bits": 16,
+   "duration": 1.3999546485260772,
+   "peak": 0.546783447265625,
+   "rms": 0.13820333114370825,
+   "clipRatio": 0,
+   "zcr": 0.5907544786031294
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "AT13",
+  "name": "Giấy xé gió",
+  "group": "Âm thanh",
+  "kind": "audio",
+  "dot": "AI026",
+  "episodes": [
+   26,
+   225
+  ],
+  "path": "assets/AT/AT13.js",
+  "size": 83217,
+  "sha256": "ed1d45b4f8be0e9d3a037802e6c90f2892ad39f63a35ec6de08b6fefd360451b",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "rate": 22050,
+   "bits": 16,
+   "duration": 1.3999546485260772,
+   "peak": 0.546783447265625,
+   "rms": 0.12675543767171588,
+   "clipRatio": 0,
+   "zcr": 0.5923742265703457
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "AT14",
+  "name": "Két bật",
+  "group": "Âm thanh",
+  "kind": "audio",
+  "dot": "AI026",
+  "episodes": [
+   26
+  ],
+  "path": "assets/AT/AT14.js",
+  "size": 71449,
+  "sha256": "5d17978d97af267e8e97278fd51736e5f59b7e08adfd89b56596ca2157b74b00",
+  "qa": 9.5,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 1.5
+  },
+  "metrics": {
+   "rate": 22050,
+   "bits": 16,
+   "duration": 1.2,
+   "peak": 0.546783447265625,
+   "rms": 0.17410608506677067,
+   "clipRatio": 0,
+   "zcr": 0.15918367346938775
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "AT15",
+  "name": "Núm xoay",
+  "group": "Âm thanh",
+  "kind": "audio",
+  "dot": "AI026",
+  "episodes": [
+   26
+  ],
+  "path": "assets/AT/AT15.js",
+  "size": 71447,
+  "sha256": "c9564632a72caf34dd1b33dcedcd440314509ff1a903c621a0179d123eb2c1bd",
+  "qa": 9.5,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 1.5
+  },
+  "metrics": {
+   "rate": 22050,
+   "bits": 16,
+   "duration": 1.2,
+   "peak": 0.546783447265625,
+   "rms": 0.17410902579324933,
+   "clipRatio": 0,
+   "zcr": 0.15925925925925927
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "AT16",
+  "name": "Máy già khục khặc",
+  "group": "Âm thanh",
+  "kind": "audio",
+  "dot": "AI026",
+  "episodes": [
+   26
+  ],
+  "path": "assets/AT/AT16.js",
+  "size": 130234,
+  "sha256": "ffe767139eb5f4329e2728f258fc713fe4efb1b820cc4fe971e1be05c788803b",
+  "qa": 9.5,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 1.5
+  },
+  "metrics": {
+   "rate": 22050,
+   "bits": 16,
+   "duration": 2.2,
+   "peak": 0.546783447265625,
+   "rms": 0.14142891700632865,
+   "clipRatio": 0,
+   "zcr": 0.0943104514533086
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "AT17",
+  "name": "Khủng long gầm khẽ",
+  "group": "Âm thanh",
+  "kind": "audio",
+  "dot": "AI026",
+  "episodes": [
+   26
+  ],
+  "path": "assets/AT/AT17.js",
+  "size": 112587,
+  "sha256": "dcc8cbe79d70a7e1845388b3aa83132aa7720346d46a99b26321d67a25122250",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "rate": 22050,
+   "bits": 16,
+   "duration": 1.9,
+   "peak": 0.546783447265625,
+   "rms": 0.13037395920624767,
+   "clipRatio": 0,
+   "zcr": 0.053419262441818834
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "AT18",
+  "name": "Tiếng phố buổi sáng",
+  "group": "Âm thanh",
+  "kind": "audio",
+  "dot": "AI026",
+  "episodes": [
+   26
+  ],
+  "path": "assets/AT/AT18.js",
+  "size": 153864,
+  "sha256": "c98ab5b78500f06f0ef3fcee9d4610ae99952f2aff929ff5b1aae0cef0b7f7e5",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "rate": 22050,
+   "bits": 16,
+   "duration": 2.6,
+   "peak": 0.546783447265625,
+   "rms": 0.11221044813355252,
+   "clipRatio": 0,
+   "zcr": 0.238426652712367
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "AT19",
+  "name": "Bờ sông",
+  "group": "Âm thanh",
+  "kind": "audio",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/AT/AT19.js",
+  "size": 153834,
+  "sha256": "5f91aa85677058effa013af7053a10250eb9a2b8e16e86b6a40a0d4b9417b7ed",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "rate": 22050,
+   "bits": 16,
+   "duration": 2.6,
+   "peak": 0.546783447265625,
+   "rms": 0.11125795372763143,
+   "clipRatio": 0,
+   "zcr": 0.23956043956043957
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
   "id": "AT20",
   "name": "Cầu chuyển khớp",
   "group": "Âm thanh",
@@ -254,6 +607,230 @@
    "rms": 0.20089195208921207,
    "clipRatio": 0,
    "zcr": 0.07000133386688008
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "AT21",
+  "name": "Màn hình bật",
+  "group": "Âm thanh",
+  "kind": "audio",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/AT/AT21.js",
+  "size": 71463,
+  "sha256": "3d1431bf27d800cd930cd5f579918c144c603e6fb7536cdf20ff41e2c69cbdf3",
+  "qa": 9.5,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 1.5
+  },
+  "metrics": {
+   "rate": 22050,
+   "bits": 16,
+   "duration": 1.2,
+   "peak": 0.546783447265625,
+   "rms": 0.17424688567020305,
+   "clipRatio": 0,
+   "zcr": 0.15978835978835979
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "AT22",
+  "name": "Quét bút",
+  "group": "Âm thanh",
+  "kind": "audio",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/AT/AT22.js",
+  "size": 89111,
+  "sha256": "ce863474e0f489fdff68a0e0e7ba9660d935ea8ba9872f0b2885bbc2799c9f94",
+  "qa": 9.5,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 1.5
+  },
+  "metrics": {
+   "rate": 22050,
+   "bits": 16,
+   "duration": 1.5,
+   "peak": 0.546783447265625,
+   "rms": 0.19933837751715325,
+   "clipRatio": 0,
+   "zcr": 0.07204837490551776
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "AT23",
+  "name": "Lá xào xạc",
+  "group": "Âm thanh",
+  "kind": "audio",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/AT/AT23.js",
+  "size": 153843,
+  "sha256": "475cfc87be7a13b93b7d1690a2a34b31276bf1d0c29a000f0a1a1328b4a55d67",
+  "qa": 9.5,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 1.5
+  },
+  "metrics": {
+   "rate": 22050,
+   "bits": 16,
+   "duration": 2.6,
+   "peak": 0.546783447265625,
+   "rms": 0.10654807440494839,
+   "clipRatio": 0,
+   "zcr": 0.2376068376068376
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "AT24",
+  "name": "Nước vỗ chân cầu",
+  "group": "Âm thanh",
+  "kind": "audio",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/AT/AT24.js",
+  "size": 153863,
+  "sha256": "1c05602ef099c94af00dc79368d738c1fcb0840e04b087f2f60af34d3f77d5f9",
+  "qa": 9.5,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 1.5
+  },
+  "metrics": {
+   "rate": 22050,
+   "bits": 16,
+   "duration": 2.6,
+   "peak": 0.546783447265625,
+   "rms": 0.10973906367678454,
+   "clipRatio": 0,
+   "zcr": 0.23506017791732078
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "AT26",
+  "name": "Chuông báo thư",
+  "group": "Âm thanh",
+  "kind": "audio",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/AT/AT26.js",
+  "size": 71465,
+  "sha256": "a7f873fd815636d79ba439a8654e0ce5d222b45e5cf575226c22ff11baca27d7",
+  "qa": 9.5,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 1.5
+  },
+  "metrics": {
+   "rate": 22050,
+   "bits": 16,
+   "duration": 1.2,
+   "peak": 0.546783447265625,
+   "rms": 0.17408700411511305,
+   "clipRatio": 0,
+   "zcr": 0.1602418745275888
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "AT27",
+  "name": "Kim loại hạ xuống",
+  "group": "Âm thanh",
+  "kind": "audio",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/AT/AT27.js",
+  "size": 106723,
+  "sha256": "c125bdca959ee4ef8f3547719c8959ba5022865bf66d78c1d7c58b7094c4cf5b",
+  "qa": 9.5,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 1.5
+  },
+  "metrics": {
+   "rate": 22050,
+   "bits": 16,
+   "duration": 1.8,
+   "peak": 0.546783447265625,
+   "rms": 0.11780629165674723,
+   "clipRatio": 0,
+   "zcr": 0.1651297556059461
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "AT28",
+  "name": "Vải bung",
+  "group": "Âm thanh",
+  "kind": "audio",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/AT/AT28.js",
+  "size": 65503,
+  "sha256": "0ecc3d237599f67a12f15566127554483fb04cc9d07dce749194077a6c6e889b",
+  "qa": 9.5,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 1.5
+  },
+  "metrics": {
+   "rate": 22050,
+   "bits": 16,
+   "duration": 1.1,
+   "peak": 0.546783447265625,
+   "rms": 0.15518601365077575,
+   "clipRatio": 0,
+   "zcr": 0.572005772005772
   },
   "errors": [],
   "status": "PASS"
@@ -1271,6 +1848,64 @@
   "status": "PASS"
  },
  {
+  "id": "BM02",
+  "name": "Phố Hà Nội thu nhỏ",
+  "group": "Bối cảnh",
+  "kind": "setting",
+  "dot": "AI026",
+  "episodes": [
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50
+  ],
+  "path": "assets/BM/BM02.js",
+  "size": 13617,
+  "sha256": "c49d4a2401e2fda89d6facce852b6a3c383bf651ae22e42e3aa02f6016942a0b",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 86,
+   "materials": 20,
+   "shapes": 6,
+   "coverage": 0.618,
+   "colorBuckets": 51,
+   "signature": "974ca305",
+   "rigJoints": 0,
+   "states": 3,
+   "attach": 0
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
   "id": "C01",
   "name": "Cầu Đồng Bộ",
   "group": "Bối cảnh",
@@ -2007,6 +2642,66 @@
   "status": "PASS"
  },
  {
+  "id": "CD12",
+  "name": "Ngồi xuống",
+  "group": "Chuyển động",
+  "kind": "motion",
+  "dot": "AI026",
+  "episodes": [
+   26
+  ],
+  "path": "assets/CD/CD12.js",
+  "size": 2188,
+  "sha256": "db13cecef4c33bbb6d11afa79e6ffccea4dc212b9cd5cc2e565212988cdad2e7",
+  "qa": 9.5,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 1.5
+  },
+  "metrics": {
+   "tracks": 22,
+   "keys": 70,
+   "amplitude": 2.1,
+   "duration": 2.2,
+   "sampledJoints": 22
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "CD13",
+  "name": "Nhảy né",
+  "group": "Chuyển động",
+  "kind": "motion",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/CD/CD13.js",
+  "size": 2346,
+  "sha256": "f60b8d471db321b484e8566d5aaf03cfce3efe1a95f27f8a01407ae603170a1e",
+  "qa": 9.5,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 1.5
+  },
+  "metrics": {
+   "tracks": 22,
+   "keys": 81,
+   "amplitude": 2.1,
+   "duration": 1.6,
+   "sampledJoints": 22
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
   "id": "CD14",
   "name": "Viết hoặc ký",
   "group": "Chuyển động",
@@ -2247,6 +2942,246 @@
   "status": "PASS"
  },
  {
+  "id": "CD22",
+  "name": "Dắt xe",
+  "group": "Chuyển động",
+  "kind": "motion",
+  "dot": "AI026",
+  "episodes": [
+   26
+  ],
+  "path": "assets/CD/CD22.js",
+  "size": 2377,
+  "sha256": "4320f9dc0a21de3bd4784d37bbbb4d4339061cee5ee51ca69916e2fedf81d422",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "tracks": 22,
+   "keys": 80,
+   "amplitude": 1.35,
+   "duration": 2.8,
+   "sampledJoints": 22
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "CD23",
+  "name": "Mở cửa kéo",
+  "group": "Chuyển động",
+  "kind": "motion",
+  "dot": "AI026",
+  "episodes": [
+   26
+  ],
+  "path": "assets/CD/CD23.js",
+  "size": 2258,
+  "sha256": "2591beac07b1797c32fd79b2a2aba62e53261fa0530ac1e2a02e0772bc68bf37",
+  "qa": 9.5,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 1.5
+  },
+  "metrics": {
+   "tracks": 22,
+   "keys": 70,
+   "amplitude": 1.35,
+   "duration": 2.2,
+   "sampledJoints": 22
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "CD24",
+  "name": "Lau đồ",
+  "group": "Chuyển động",
+  "kind": "motion",
+  "dot": "AI026",
+  "episodes": [
+   26
+  ],
+  "path": "assets/CD/CD24.js",
+  "size": 2305,
+  "sha256": "7caa31ad00feaaa061fa97c63c5916c526b1bc5be0ac24cdbb2dd7a62b34a9e2",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "tracks": 22,
+   "keys": 79,
+   "amplitude": 1.35,
+   "duration": 2.4,
+   "sampledJoints": 22
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "CD25",
+  "name": "Vặn núm",
+  "group": "Chuyển động",
+  "kind": "motion",
+  "dot": "AI026",
+  "episodes": [
+   26
+  ],
+  "path": "assets/CD/CD25.js",
+  "size": 2168,
+  "sha256": "b9acb169fc1d76e22f15869824e995ee29094baf87678e988a5e7df7fa812c2b",
+  "qa": 9.5,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 1.5
+  },
+  "metrics": {
+   "tracks": 22,
+   "keys": 72,
+   "amplitude": 1.35,
+   "duration": 1.8,
+   "sampledJoints": 22
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "CD26",
+  "name": "Tháo bảng",
+  "group": "Chuyển động",
+  "kind": "motion",
+  "dot": "AI026",
+  "episodes": [
+   26
+  ],
+  "path": "assets/CD/CD26.js",
+  "size": 2188,
+  "sha256": "9f4351b280577b2be49fb790a03900590d1246133638a3254b14b87f92910160",
+  "qa": 9.5,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 1.5
+  },
+  "metrics": {
+   "tracks": 22,
+   "keys": 70,
+   "amplitude": 1.35,
+   "duration": 2.2,
+   "sampledJoints": 22
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "CD27",
+  "name": "Xếp hàng tiến bước",
+  "group": "Chuyển động",
+  "kind": "motion",
+  "dot": "AI026",
+  "episodes": [
+   26
+  ],
+  "path": "assets/CD/CD27.js",
+  "size": 2383,
+  "sha256": "211ffa6e9c6e8e9117daf2b224b046001c63ec9186a536683c890b64d9e18394",
+  "qa": 9.5,
+  "scores": {
+   "content": 2,
+   "quality": 1.5,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "tracks": 22,
+   "keys": 84,
+   "amplitude": 0.62,
+   "duration": 3,
+   "sampledJoints": 22
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "CD28",
+  "name": "Gọi khách",
+  "group": "Chuyển động",
+  "kind": "motion",
+  "dot": "AI026",
+  "episodes": [
+   26
+  ],
+  "path": "assets/CD/CD28.js",
+  "size": 2221,
+  "sha256": "c1dfbab033656f8def83b067bb0189eda3799ab16e6a956c14638dbaebd8f55c",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "tracks": 22,
+   "keys": 73,
+   "amplitude": 2.7,
+   "duration": 2.2,
+   "sampledJoints": 22
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "CD29",
+  "name": "Ngẩng đầu khỏi cổng",
+  "group": "Chuyển động",
+  "kind": "motion",
+  "dot": "AI026",
+  "episodes": [
+   26
+  ],
+  "path": "assets/CD/CD29.js",
+  "size": 2159,
+  "sha256": "53878043d1b2407b7f64a18a71c76b6c7d564c6a9211b06753de71db9358dd31",
+  "qa": 9.5,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 1.5
+  },
+  "metrics": {
+   "tracks": 22,
+   "keys": 70,
+   "amplitude": 2.1,
+   "duration": 1.8,
+   "sampledJoints": 22
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
   "id": "CD30",
   "name": "Cầu nghiêng",
   "group": "Chuyển động",
@@ -2272,6 +3207,306 @@
    "amplitude": 0.4,
    "duration": 3,
    "sampledJoints": 25
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "CD31",
+  "name": "Cầu chớp mắt",
+  "group": "Chuyển động",
+  "kind": "motion",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/CD/CD31.js",
+  "size": 2026,
+  "sha256": "2db623105f449f19733d6bfd3a7f80e74961769e650de4ad215589514b390cbf",
+  "qa": 9,
+  "scores": {
+   "content": 2,
+   "quality": 1,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "tracks": 22,
+   "keys": 66,
+   "amplitude": 0.32,
+   "duration": 1.6,
+   "sampledJoints": 22
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "CD32",
+  "name": "Chân cầu nâng và hạ",
+  "group": "Chuyển động",
+  "kind": "motion",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/CD/CD32.js",
+  "size": 2253,
+  "sha256": "a145a216847fdffb87ab76a31cfe95ecce9732ecb6d776eb52a061389dd3a446",
+  "qa": 8.5,
+  "scores": {
+   "content": 2,
+   "quality": 1,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 1.5
+  },
+  "metrics": {
+   "tracks": 25,
+   "keys": 75,
+   "amplitude": 0.4,
+   "duration": 2.6,
+   "sampledJoints": 25
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "CD33",
+  "name": "Cầu chạy đổi đầu",
+  "group": "Chuyển động",
+  "kind": "motion",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/CD/CD33.js",
+  "size": 2514,
+  "sha256": "fed74403c0918e765fd8bf977cfc95ef6419c767050d09aa4bdaed2d45ff206f",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "tracks": 22,
+   "keys": 87,
+   "amplitude": 2.7,
+   "duration": 2.8,
+   "sampledJoints": 22
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "CD34",
+  "name": "Cầu thay mũ",
+  "group": "Chuyển động",
+  "kind": "motion",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/CD/CD34.js",
+  "size": 2186,
+  "sha256": "d284d95dab441c1b45a8e8b0746cdd55b75e6a5f5e20be3241d0e6c15ee49052",
+  "qa": 9.5,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 1.5
+  },
+  "metrics": {
+   "tracks": 22,
+   "keys": 73,
+   "amplitude": 2.7,
+   "duration": 2.4,
+   "sampledJoints": 22
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "CD35",
+  "name": "Cầu ngậm dây",
+  "group": "Chuyển động",
+  "kind": "motion",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/CD/CD35.js",
+  "size": 2242,
+  "sha256": "3fbdd4c017791ce646b23d86cddfe3a41ae52592e201d74716e6bf3a3236f11e",
+  "qa": 9.5,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 1.5
+  },
+  "metrics": {
+   "tracks": 22,
+   "keys": 72,
+   "amplitude": 1.35,
+   "duration": 2.2,
+   "sampledJoints": 22
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "CD36",
+  "name": "Vẽ giữa không trung",
+  "group": "Chuyển động",
+  "kind": "motion",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/CD/CD36.js",
+  "size": 2342,
+  "sha256": "0436d63738fbd35f19420a275bad745bb715cc9b7830dfe7c55859efb4930740",
+  "qa": 9.5,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 1.5
+  },
+  "metrics": {
+   "tracks": 22,
+   "keys": 80,
+   "amplitude": 2.7,
+   "duration": 2.8,
+   "sampledJoints": 22
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "CD37",
+  "name": "Mở hai khung dự báo",
+  "group": "Chuyển động",
+  "kind": "motion",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/CD/CD37.js",
+  "size": 2174,
+  "sha256": "21f6ee3cd50f9ae733e9bee24499d92e1316b1ace09c98727ff6b676e3fc3cf3",
+  "qa": 9.5,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 1.5
+  },
+  "metrics": {
+   "tracks": 22,
+   "keys": 72,
+   "amplitude": 2.7,
+   "duration": 2.4,
+   "sampledJoints": 22
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "CD38",
+  "name": "Trải chiếu",
+  "group": "Chuyển động",
+  "kind": "motion",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/CD/CD38.js",
+  "size": 2316,
+  "sha256": "f4dc5464be1073020aa92f1bcc4f08d26a8b3e6f82cd9fc101544d7cf8315238",
+  "qa": 9.5,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 1.5
+  },
+  "metrics": {
+   "tracks": 22,
+   "keys": 74,
+   "amplitude": 2.1,
+   "duration": 2.6,
+   "sampledJoints": 22
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "CD39",
+  "name": "Cầm kéo cắt",
+  "group": "Chuyển động",
+  "kind": "motion",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/CD/CD39.js",
+  "size": 2121,
+  "sha256": "5c210080035a66d15408f537906cb138a312d552092467a4a87fdb1d2661dfa9",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "tracks": 22,
+   "keys": 72,
+   "amplitude": 1.35,
+   "duration": 2,
+   "sampledJoints": 22
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "CD40",
+  "name": "Quét lá",
+  "group": "Chuyển động",
+  "kind": "motion",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/CD/CD40.js",
+  "size": 2307,
+  "sha256": "406b440369e02348aca31ad31d3eabb638aa128ecbed0e9acff1c754aafac78c",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "tracks": 22,
+   "keys": 79,
+   "amplitude": 1.35,
+   "duration": 2.8,
+   "sampledJoints": 22
   },
   "errors": [],
   "status": "PASS"
@@ -2375,6 +3610,185 @@
   "status": "PASS"
  },
  {
+  "id": "DC05",
+  "name": "Xe máy hai đồng hồ",
+  "group": "Đạo cụ gốc",
+  "kind": "visual",
+  "dot": "AI026",
+  "episodes": [
+   26,
+   31,
+   50,
+   234
+  ],
+  "path": "assets/DC/DC05.js",
+  "size": 3258,
+  "sha256": "19cfe3a123c56295310a2b385325d4caa1937422c7379cab69624f0dd050103b",
+  "qa": 9.5,
+  "scores": {
+   "content": 2,
+   "quality": 1.5,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 18,
+   "materials": 12,
+   "shapes": 6,
+   "coverage": 0.637,
+   "colorBuckets": 26,
+   "signature": "e9a3f6b1",
+   "rigJoints": 0,
+   "states": 4,
+   "attach": 2
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "DC06",
+  "name": "Ghế nhựa",
+  "group": "Đạo cụ gốc",
+  "kind": "visual",
+  "dot": "AI026",
+  "episodes": [
+   26,
+   29
+  ],
+  "path": "assets/DC/DC06.js",
+  "size": 2107,
+  "sha256": "02ecfc43c24f668a4121620e9461cba31dc13a70daf7a2250b90f8493371bc9f",
+  "qa": 8.5,
+  "scores": {
+   "content": 1.5,
+   "quality": 1.5,
+   "function": 2,
+   "consistency": 1.5,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 10,
+   "materials": 2,
+   "shapes": 3,
+   "coverage": 0.679,
+   "colorBuckets": 16,
+   "signature": "543ef1e8",
+   "rigJoints": 0,
+   "states": 3,
+   "attach": 2
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "DC07",
+  "name": "Ấm trà",
+  "group": "Đạo cụ gốc",
+  "kind": "visual",
+  "dot": "AI026",
+  "episodes": [
+   26,
+   29
+  ],
+  "path": "assets/DC/DC07.js",
+  "size": 2652,
+  "sha256": "71aa69d1a6b7a73e9f4bae673c723bb488de670bf0f11892fe186e19fcfcd059",
+  "qa": 8.5,
+  "scores": {
+   "content": 1.5,
+   "quality": 1.5,
+   "function": 1.5,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 14,
+   "materials": 7,
+   "shapes": 6,
+   "coverage": 0.628,
+   "colorBuckets": 26,
+   "signature": "fe0e5cf2",
+   "rigJoints": 0,
+   "states": 2,
+   "attach": 2
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "DC08",
+  "name": "Cổng dịch chuyển",
+  "group": "Đạo cụ gốc",
+  "kind": "visual",
+  "dot": "AI026",
+  "episodes": [
+   26,
+   32
+  ],
+  "path": "assets/DC/DC08.js",
+  "size": 2186,
+  "sha256": "596931f2beff92990c0157f11f7794c134c79f2fa935152d37caa2ab61ba3801",
+  "qa": 8,
+  "scores": {
+   "content": 1.5,
+   "quality": 1.5,
+   "function": 2,
+   "consistency": 1.5,
+   "reuse": 1.5
+  },
+  "metrics": {
+   "parts": 10,
+   "materials": 4,
+   "shapes": 4,
+   "coverage": 0.759,
+   "colorBuckets": 19,
+   "signature": "807f6ae2",
+   "rigJoints": 0,
+   "states": 3,
+   "attach": 1
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "DC09",
+  "name": "Dải lịch",
+  "group": "Đạo cụ gốc",
+  "kind": "visual",
+  "dot": "AI026",
+  "episodes": [
+   26,
+   51,
+   65,
+   66
+  ],
+  "path": "assets/DC/DC09.js",
+  "size": 2189,
+  "sha256": "8ae184e317bb5182a422a16f2040d6f97d9562f92204b34a714a3a8f60788b8b",
+  "qa": 8.5,
+  "scores": {
+   "content": 1.5,
+   "quality": 1.5,
+   "function": 2,
+   "consistency": 1.5,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 10,
+   "materials": 4,
+   "shapes": 5,
+   "coverage": 0.691,
+   "colorBuckets": 16,
+   "signature": "da3f6e6a",
+   "rigJoints": 0,
+   "states": 4,
+   "attach": 2
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
   "id": "DC28",
   "name": "Kính một mắt",
   "group": "Đạo cụ gốc",
@@ -2398,11 +3812,47 @@
    "parts": 9,
    "materials": 4,
    "shapes": 4,
-   "coverage": 0.375,
+   "coverage": 0.377,
    "colorBuckets": 23,
    "signature": "a4b853a0",
    "rigJoints": 0,
    "states": 3,
+   "attach": 2
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "DC29",
+  "name": "Cuộn khế ước",
+  "group": "Đạo cụ gốc",
+  "kind": "visual",
+  "dot": "AI026",
+  "episodes": [
+   26,
+   120,
+   236
+  ],
+  "path": "assets/DC/DC29.js",
+  "size": 1489,
+  "sha256": "77838f59697ca6d206211872895abfe16eb14d703a3d545fafd6acfeef254f58",
+  "qa": 8,
+  "scores": {
+   "content": 1,
+   "quality": 1.5,
+   "function": 2,
+   "consistency": 1.5,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 5,
+   "materials": 3,
+   "shapes": 4,
+   "coverage": 0.454,
+   "colorBuckets": 15,
+   "signature": "be6e0e49",
+   "rigJoints": 0,
+   "states": 4,
    "attach": 2
   },
   "errors": [],
@@ -2480,6 +3930,75 @@
   "status": "PASS"
  },
  {
+  "id": "DC42",
+  "name": "Ghế thị trưởng mạ vàng",
+  "group": "Đạo cụ gốc",
+  "kind": "visual",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/DC/DC42.js",
+  "size": 2134,
+  "sha256": "48afba885241a0eec0d767fa528d75f98ba5e95627535ccd9f0ee1f7a2775165",
+  "qa": 8.5,
+  "scores": {
+   "content": 1.5,
+   "quality": 1.5,
+   "function": 2,
+   "consistency": 1.5,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 10,
+   "materials": 1,
+   "shapes": 3,
+   "coverage": 0.679,
+   "colorBuckets": 17,
+   "signature": "cb71ee57",
+   "rigJoints": 0,
+   "states": 3,
+   "attach": 2
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "DC46",
+  "name": "Bàn cờ",
+  "group": "Đạo cụ gốc",
+  "kind": "visual",
+  "dot": "AI225",
+  "episodes": [
+   178,
+   225
+  ],
+  "path": "assets/DC/DC46.js",
+  "size": 7366,
+  "sha256": "39aa556fb6b280612389c6f6f7e1795af82dae0b3343f61ef4b4ce6982c45275",
+  "qa": 9,
+  "scores": {
+   "content": 2,
+   "quality": 1.5,
+   "function": 2,
+   "consistency": 1.5,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 51,
+   "materials": 4,
+   "shapes": 3,
+   "coverage": 0.738,
+   "colorBuckets": 26,
+   "signature": "b037bdb1",
+   "rigJoints": 0,
+   "states": 3,
+   "attach": 2
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
   "id": "DK01",
   "name": "Cổng hoa cưới",
   "group": "Đạo cụ bổ sung",
@@ -2503,7 +4022,7 @@
    "parts": 19,
    "materials": 10,
    "shapes": 4,
-   "coverage": 0.685,
+   "coverage": 0.687,
    "colorBuckets": 22,
    "signature": "86465370",
    "rigJoints": 0,
@@ -2538,7 +4057,7 @@
    "parts": 6,
    "materials": 4,
    "shapes": 3,
-   "coverage": 0.652,
+   "coverage": 0.658,
    "colorBuckets": 18,
    "signature": "443ba27f",
    "rigJoints": 0,
@@ -2698,23 +4217,23 @@
    1
   ],
   "path": "assets/DK/DK07.js",
-  "size": 4672,
-  "sha256": "ecd8c4d6599a3c3e66083f6115482fd573d5462cd3d2bc5d4bedb0dc32bc5817",
-  "qa": 9.5,
+  "size": 2355,
+  "sha256": "b7309202527be5b480d804a6f58b1df56f5089483bd008c8ea3a8388194e35a4",
+  "qa": 9,
   "scores": {
-   "content": 2,
+   "content": 1.5,
    "quality": 2,
    "function": 1.5,
    "consistency": 2,
    "reuse": 2
   },
   "metrics": {
-   "parts": 28,
-   "materials": 15,
-   "shapes": 6,
-   "coverage": 0.651,
-   "colorBuckets": 33,
-   "signature": "4b6cf959",
+   "parts": 12,
+   "materials": 11,
+   "shapes": 4,
+   "coverage": 0.644,
+   "colorBuckets": 27,
+   "signature": "39ff86b6",
    "rigJoints": 0,
    "states": 2,
    "attach": 2
@@ -2857,6 +4376,809 @@
    "signature": "7f4731cc",
    "rigJoints": 0,
    "states": 4,
+   "attach": 2
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "DK12",
+  "name": "Cửa cuốn tiệm xe",
+  "group": "Đạo cụ bổ sung",
+  "kind": "visual",
+  "dot": "AI026",
+  "episodes": [
+   26
+  ],
+  "path": "assets/DK/DK12.js",
+  "size": 2196,
+  "sha256": "37a2ecdafdcef7355c99bdd928af2a5fc6a1a9b2972e4fc75a0194daacb3dab4",
+  "qa": 8,
+  "scores": {
+   "content": 1.5,
+   "quality": 1.5,
+   "function": 2,
+   "consistency": 1.5,
+   "reuse": 1.5
+  },
+  "metrics": {
+   "parts": 11,
+   "materials": 3,
+   "shapes": 1,
+   "coverage": 0.742,
+   "colorBuckets": 17,
+   "signature": "a2f8664a",
+   "rigJoints": 0,
+   "states": 3,
+   "attach": 1
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "DK13",
+  "name": "Máy bay giấy tự mở",
+  "group": "Đạo cụ bổ sung",
+  "kind": "visual",
+  "dot": "AI026",
+  "episodes": [
+   26,
+   225,
+   226
+  ],
+  "path": "assets/DK/DK13.js",
+  "size": 1513,
+  "sha256": "cff045178bec9e77037c63dc848023879a12ba7b5a893dfeab3c8778dd11d0d8",
+  "qa": 8,
+  "scores": {
+   "content": 1,
+   "quality": 1.5,
+   "function": 2,
+   "consistency": 1.5,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 5,
+   "materials": 4,
+   "shapes": 3,
+   "coverage": 0.709,
+   "colorBuckets": 19,
+   "signature": "2bddd6a4",
+   "rigJoints": 0,
+   "states": 4,
+   "attach": 2
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "DK14",
+  "name": "Biên nhận thuê xe",
+  "group": "Đạo cụ bổ sung",
+  "kind": "visual",
+  "dot": "AI026",
+  "episodes": [
+   26
+  ],
+  "path": "assets/DK/DK14.js",
+  "size": 4691,
+  "sha256": "1be6c6f619b03869abf957f22e244213b20cca35fbecc3da68cddf05b26eda27",
+  "qa": 9.5,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 1.5,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 28,
+   "materials": 14,
+   "shapes": 6,
+   "coverage": 0.651,
+   "colorBuckets": 33,
+   "signature": "8973e2f6",
+   "rigJoints": 0,
+   "states": 2,
+   "attach": 2
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "DK15",
+  "name": "Máy tính tiền",
+  "group": "Đạo cụ bổ sung",
+  "kind": "visual",
+  "dot": "AI026",
+  "episodes": [
+   26,
+   144,
+   208
+  ],
+  "path": "assets/DK/DK15.js",
+  "size": 2061,
+  "sha256": "9a3f30b9d0f905305238ac6e574f5e523ef9fee03e04229c89c8137309926938",
+  "qa": 8,
+  "scores": {
+   "content": 1,
+   "quality": 1.5,
+   "function": 2,
+   "consistency": 1.5,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 9,
+   "materials": 2,
+   "shapes": 2,
+   "coverage": 0.658,
+   "colorBuckets": 15,
+   "signature": "a4c7c3dc",
+   "rigJoints": 0,
+   "states": 3,
+   "attach": 2
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "DK16",
+  "name": "Tờ tiền",
+  "group": "Đạo cụ bổ sung",
+  "kind": "visual",
+  "dot": "AI026",
+  "episodes": [
+   26
+  ],
+  "path": "assets/DK/DK16.js",
+  "size": 2037,
+  "sha256": "82a6a0bf469e0335fb15af696de0a1a356afe57394fe3374fd600b82df721f26",
+  "qa": 8,
+  "scores": {
+   "content": 1,
+   "quality": 1.5,
+   "function": 2,
+   "consistency": 1.5,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 9,
+   "materials": 2,
+   "shapes": 2,
+   "coverage": 0.679,
+   "colorBuckets": 15,
+   "signature": "933fe5e8",
+   "rigJoints": 0,
+   "states": 3,
+   "attach": 2
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "DK17",
+  "name": "Mũ bảo hiểm chỉnh năm",
+  "group": "Đạo cụ bổ sung",
+  "kind": "visual",
+  "dot": "AI026",
+  "episodes": [
+   26,
+   234
+  ],
+  "path": "assets/DK/DK17.js",
+  "size": 1673,
+  "sha256": "9eaf17333018e1a7fd5b86f850ac515cf09928efe48317b5aedadb1b4618dd3a",
+  "qa": 8.5,
+  "scores": {
+   "content": 1,
+   "quality": 1.5,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 6,
+   "materials": 5,
+   "shapes": 5,
+   "coverage": 0.733,
+   "colorBuckets": 19,
+   "signature": "97faf7ec",
+   "rigJoints": 0,
+   "states": 3,
+   "attach": 2
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "DK18",
+  "name": "Bộ rêu, tổ chim và lá tiền sử",
+  "group": "Đạo cụ bổ sung",
+  "kind": "visual",
+  "dot": "AI026",
+  "episodes": [
+   26
+  ],
+  "path": "assets/DK/DK18.js",
+  "size": 2094,
+  "sha256": "892bd67880fffedbc74a475486abd4189043ac76681a3a96e2dcccb33f5779d6",
+  "qa": 8,
+  "scores": {
+   "content": 1,
+   "quality": 1.5,
+   "function": 2,
+   "consistency": 1.5,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 9,
+   "materials": 2,
+   "shapes": 2,
+   "coverage": 0.668,
+   "colorBuckets": 15,
+   "signature": "47e5f4ba",
+   "rigJoints": 0,
+   "states": 3,
+   "attach": 2
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "DK19",
+  "name": "Biên bản bảo dưỡng",
+  "group": "Đạo cụ bổ sung",
+  "kind": "visual",
+  "dot": "AI026",
+  "episodes": [
+   26
+  ],
+  "path": "assets/DK/DK19.js",
+  "size": 4703,
+  "sha256": "d6c7b39b55b933f49deda1b94f9a83913e485c3914117b2cf0fcec896e7f18f3",
+  "qa": 9.5,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 1.5,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 28,
+   "materials": 14,
+   "shapes": 6,
+   "coverage": 0.651,
+   "colorBuckets": 33,
+   "signature": "26592a40",
+   "rigJoints": 0,
+   "states": 2,
+   "attach": 2
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "DK20",
+  "name": "Bảng bán hàng",
+  "group": "Đạo cụ bổ sung",
+  "kind": "visual",
+  "dot": "AI026",
+  "episodes": [
+   26
+  ],
+  "path": "assets/DK/DK20.js",
+  "size": 1487,
+  "sha256": "0271d3d3448fa4116e666b247666ff962e178651f841170605bf7005ed2d8dac",
+  "qa": 8.5,
+  "scores": {
+   "content": 1,
+   "quality": 1.5,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 5,
+   "materials": 5,
+   "shapes": 4,
+   "coverage": 0.762,
+   "colorBuckets": 17,
+   "signature": "3c615231",
+   "rigJoints": 0,
+   "states": 4,
+   "attach": 2
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "DK21",
+  "name": "Đơn tách hộ có dấu chân",
+  "group": "Đạo cụ bổ sung",
+  "kind": "visual",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/DK/DK21.js",
+  "size": 2497,
+  "sha256": "1975a3df6a9398a18a162f044f78b178905acf5e55584c6d2543ac292c3840e2",
+  "qa": 9,
+  "scores": {
+   "content": 1.5,
+   "quality": 1.5,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 12,
+   "materials": 5,
+   "shapes": 4,
+   "coverage": 0.722,
+   "colorBuckets": 17,
+   "signature": "ad6b489d",
+   "rigJoints": 0,
+   "states": 4,
+   "attach": 2
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "DK22",
+  "name": "Mũ thị trưởng",
+  "group": "Đạo cụ bổ sung",
+  "kind": "visual",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/DK/DK22.js",
+  "size": 1480,
+  "sha256": "34cc321f724ff804248f5f4f8b1d3a15f0f90bf46685bd9582e5263ae85fc9b7",
+  "qa": 8,
+  "scores": {
+   "content": 1,
+   "quality": 1.5,
+   "function": 2,
+   "consistency": 1.5,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 5,
+   "materials": 4,
+   "shapes": 4,
+   "coverage": 0.685,
+   "colorBuckets": 17,
+   "signature": "dd37ce63",
+   "rigJoints": 0,
+   "states": 3,
+   "attach": 2
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "DK23",
+  "name": "Dải băng khánh thành",
+  "group": "Đạo cụ bổ sung",
+  "kind": "visual",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/DK/DK23.js",
+  "size": 1599,
+  "sha256": "5f41361b866f1b9bd764bfb4a8de6389646e406c421764473cb16d9e460c09cb",
+  "qa": 8,
+  "scores": {
+   "content": 1,
+   "quality": 1.5,
+   "function": 1.5,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 6,
+   "materials": 6,
+   "shapes": 2,
+   "coverage": 0.767,
+   "colorBuckets": 22,
+   "signature": "5088a033",
+   "rigJoints": 0,
+   "states": 2,
+   "attach": 2
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "DK24",
+  "name": "Mũ bảo vệ",
+  "group": "Đạo cụ bổ sung",
+  "kind": "visual",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/DK/DK24.js",
+  "size": 1326,
+  "sha256": "15227fe23d678c3c73d16af7344f1264beb4ebbdb433ce29c840bba326067e96",
+  "qa": 8,
+  "scores": {
+   "content": 1,
+   "quality": 1.5,
+   "function": 2,
+   "consistency": 1.5,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 4,
+   "materials": 4,
+   "shapes": 4,
+   "coverage": 0.732,
+   "colorBuckets": 17,
+   "signature": "6795d6c7",
+   "rigJoints": 0,
+   "states": 3,
+   "attach": 2
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "DK25",
+  "name": "Cà vạt lễ phục",
+  "group": "Đạo cụ bổ sung",
+  "kind": "visual",
+  "dot": "AI225",
+  "episodes": [
+   101,
+   121,
+   225
+  ],
+  "path": "assets/DK/DK25.js",
+  "size": 1767,
+  "sha256": "e30a50a46733d7a893e1104a2097367f2645c497847a17075b1d07bcc90a6e48",
+  "qa": 8.5,
+  "scores": {
+   "content": 1,
+   "quality": 1.5,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 7,
+   "materials": 6,
+   "shapes": 5,
+   "coverage": 0.703,
+   "colorBuckets": 17,
+   "signature": "cf2de557",
+   "rigJoints": 0,
+   "states": 3,
+   "attach": 2
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "DK26",
+  "name": "Kéo cắt băng",
+  "group": "Đạo cụ bổ sung",
+  "kind": "visual",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/DK/DK26.js",
+  "size": 1608,
+  "sha256": "aa345ec9e2b85ecae42595165a1bc7d07e95598379999052a3ed0a1ee00a9d5e",
+  "qa": 8,
+  "scores": {
+   "content": 1,
+   "quality": 1.5,
+   "function": 2,
+   "consistency": 1.5,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 6,
+   "materials": 4,
+   "shapes": 3,
+   "coverage": 0.646,
+   "colorBuckets": 19,
+   "signature": "c81d1b1c",
+   "rigJoints": 0,
+   "states": 3,
+   "attach": 2
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "DK27",
+  "name": "Chổi nhỏ",
+  "group": "Đạo cụ bổ sung",
+  "kind": "visual",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/DK/DK27.js",
+  "size": 2294,
+  "sha256": "f18dbe5ef8780ea0933e0a8e4e14bc7cc7676ae35a0efbe5863b1fed944c0b47",
+  "qa": 8.5,
+  "scores": {
+   "content": 1.5,
+   "quality": 1.5,
+   "function": 2,
+   "consistency": 1.5,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 11,
+   "materials": 4,
+   "shapes": 3,
+   "coverage": 0.643,
+   "colorBuckets": 21,
+   "signature": "e7888727",
+   "rigJoints": 0,
+   "states": 3,
+   "attach": 2
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "DK28",
+  "name": "Ghế băng",
+  "group": "Đạo cụ bổ sung",
+  "kind": "visual",
+  "dot": "AI225",
+  "episodes": [
+   222,
+   225,
+   244
+  ],
+  "path": "assets/DK/DK28.js",
+  "size": 2128,
+  "sha256": "1e8d0bc1484e05c52a06eb08eca3c91168fd8c3ad46a2adaabde4fbbefe7dd07",
+  "qa": 8.5,
+  "scores": {
+   "content": 1.5,
+   "quality": 1.5,
+   "function": 2,
+   "consistency": 1.5,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 10,
+   "materials": 2,
+   "shapes": 3,
+   "coverage": 0.679,
+   "colorBuckets": 17,
+   "signature": "e42dbbb1",
+   "rigJoints": 0,
+   "states": 3,
+   "attach": 2
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "DK29",
+  "name": "Chiếu ngồi",
+  "group": "Đạo cụ bổ sung",
+  "kind": "visual",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/DK/DK29.js",
+  "size": 3006,
+  "sha256": "f9e2237fd818569f66e45b077d582018df884f7eba162e7e6da0230317169352",
+  "qa": 9,
+  "scores": {
+   "content": 1.5,
+   "quality": 2,
+   "function": 1.5,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 17,
+   "materials": 6,
+   "shapes": 2,
+   "coverage": 0.631,
+   "colorBuckets": 28,
+   "signature": "c0815637",
+   "rigJoints": 0,
+   "states": 2,
+   "attach": 2
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "DK30",
+  "name": "Lá vàng",
+  "group": "Đạo cụ bổ sung",
+  "kind": "visual",
+  "dot": "AI225",
+  "episodes": [
+   33,
+   225
+  ],
+  "path": "assets/DK/DK30.js",
+  "size": 3015,
+  "sha256": "78d553ff60f59830525eefd5a6d12c1aa4e93776efeac99defe405f96c941c17",
+  "qa": 9,
+  "scores": {
+   "content": 1.5,
+   "quality": 1.5,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 16,
+   "materials": 10,
+   "shapes": 3,
+   "coverage": 0.684,
+   "colorBuckets": 22,
+   "signature": "b69a84c7",
+   "rigJoints": 0,
+   "states": 4,
+   "attach": 2
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "DK31",
+  "name": "Màn hình quảng cáo",
+  "group": "Đạo cụ bổ sung",
+  "kind": "visual",
+  "dot": "AI225",
+  "episodes": [
+   118,
+   225
+  ],
+  "path": "assets/DK/DK31.js",
+  "size": 1763,
+  "sha256": "2de9e28967491ef0c00f16c0024fd86f8f706cc3fd29f6020b4e77251eab6e11",
+  "qa": 8.5,
+  "scores": {
+   "content": 1,
+   "quality": 1.5,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 7,
+   "materials": 5,
+   "shapes": 5,
+   "coverage": 0.703,
+   "colorBuckets": 16,
+   "signature": "0be43a4c",
+   "rigJoints": 0,
+   "states": 3,
+   "attach": 2
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "DK32",
+  "name": "Quân cờ",
+  "group": "Đạo cụ bổ sung",
+  "kind": "visual",
+  "dot": "AI225",
+  "episodes": [
+   178,
+   225
+  ],
+  "path": "assets/DK/DK32.js",
+  "size": 4492,
+  "sha256": "a18846846f5543190edf1f24dce5df277cdd42cb90c18358f20c05dd0e4746b3",
+  "qa": 9,
+  "scores": {
+   "content": 2,
+   "quality": 1.5,
+   "function": 1.5,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 28,
+   "materials": 5,
+   "shapes": 5,
+   "coverage": 0.642,
+   "colorBuckets": 25,
+   "signature": "f3aa06dd",
+   "rigJoints": 0,
+   "states": 2,
+   "attach": 2
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "DK62",
+  "name": "Kính hai khung của Gemini",
+  "group": "Đạo cụ bổ sung",
+  "kind": "visual",
+  "dot": "AI225",
+  "episodes": [
+   5,
+   30,
+   225,
+   245
+  ],
+  "path": "assets/DK/DK62.js",
+  "size": 1943,
+  "sha256": "929b3ba83889c0821ad25622ee1e69ef94b56b58071c4f22b0a5de331b852a89",
+  "qa": 8,
+  "scores": {
+   "content": 1,
+   "quality": 1.5,
+   "function": 2,
+   "consistency": 1.5,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 8,
+   "materials": 4,
+   "shapes": 4,
+   "coverage": 0.563,
+   "colorBuckets": 20,
+   "signature": "fc11325d",
+   "rigJoints": 0,
+   "states": 3,
+   "attach": 2
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "DK75",
+  "name": "Bút vẽ của Muse",
+  "group": "Đạo cụ bổ sung",
+  "kind": "visual",
+  "dot": "AI225",
+  "episodes": [
+   8,
+   23,
+   78,
+   156,
+   206,
+   225,
+   227
+  ],
+  "path": "assets/DK/DK75.js",
+  "size": 1391,
+  "sha256": "374081073c56d5f2ce8de86ad1d5bcd305ce86185379b829b2c6f0bbd6166544",
+  "qa": 8,
+  "scores": {
+   "content": 1,
+   "quality": 1.5,
+   "function": 2,
+   "consistency": 1.5,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 4,
+   "materials": 4,
+   "shapes": 3,
+   "coverage": 0.643,
+   "colorBuckets": 19,
+   "signature": "7a99419a",
+   "rigJoints": 0,
+   "states": 3,
    "attach": 2
   },
   "errors": [],
@@ -3038,6 +5360,367 @@
    "shape": "ring",
    "params": 4,
    "visible": 284
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "FX07",
+  "name": "Cổng thời gian",
+  "group": "Kỹ xảo",
+  "kind": "fx",
+  "dot": "AI026",
+  "episodes": [
+   26
+  ],
+  "path": "assets/FX/FX07.js",
+  "size": 1116,
+  "sha256": "79ea0ecf526dfd19cfa5c85dfba94b64ed68a8cc6861572c078488ccb2fcd3bc",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "particles": 260,
+   "colors": 3,
+   "shape": "grid",
+   "params": 4,
+   "visible": 238
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "FX08",
+  "name": "Lịch chạy ngược",
+  "group": "Kỹ xảo",
+  "kind": "fx",
+  "dot": "AI026",
+  "episodes": [
+   26
+  ],
+  "path": "assets/FX/FX08.js",
+  "size": 1118,
+  "sha256": "49b906378fd43d79654352a5c19eec2c0f7b12c26a8cd89a15677e49f425c712",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "particles": 300,
+   "colors": 3,
+   "shape": "ring",
+   "params": 4,
+   "visible": 283
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "FX09",
+  "name": "Máy bay giấy bay theo đường cong",
+  "group": "Kỹ xảo",
+  "kind": "fx",
+  "dot": "AI026",
+  "episodes": [
+   26,
+   225
+  ],
+  "path": "assets/FX/FX09.js",
+  "size": 1160,
+  "sha256": "97be5f547b0a1550349cb65f5a20f6e72ec13958c2e26908e4ac31f304344612",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "particles": 300,
+   "colors": 3,
+   "shape": "ring",
+   "params": 4,
+   "visible": 288
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "FX10",
+  "name": "Lão hóa tức thì",
+  "group": "Kỹ xảo",
+  "kind": "fx",
+  "dot": "AI026",
+  "episodes": [
+   26
+  ],
+  "path": "assets/FX/FX10.js",
+  "size": 1114,
+  "sha256": "c34082975d30dc6f13bf40fa5500e1bb122aa1357af42d0a0b0244c1208fc510",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "particles": 300,
+   "colors": 3,
+   "shape": "ring",
+   "params": 4,
+   "visible": 291
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "FX11",
+  "name": "Số chạy trên mặt đồng hồ",
+  "group": "Kỹ xảo",
+  "kind": "fx",
+  "dot": "AI026",
+  "episodes": [
+   26
+  ],
+  "path": "assets/FX/FX11.js",
+  "size": 1160,
+  "sha256": "105900d6f396ba7ffe636ebea36dceff1b42a02af6309036f25cee28ec3ed4b8",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "particles": 240,
+   "colors": 3,
+   "shape": "spiral",
+   "params": 4,
+   "visible": 224
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "FX12",
+  "name": "Vật thể hạ bằng luồng sáng",
+  "group": "Kỹ xảo",
+  "kind": "fx",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/FX/FX12.js",
+  "size": 1150,
+  "sha256": "0af85a8289cf8d43b98c684790b024c2f723615774e3737d858f7cf5fde61887",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "particles": 300,
+   "colors": 3,
+   "shape": "ring",
+   "params": 4,
+   "visible": 282
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "FX13",
+  "name": "Hai khung tương lai",
+  "group": "Kỹ xảo",
+  "kind": "fx",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/FX/FX13.js",
+  "size": 1124,
+  "sha256": "b06f96827fa29ce18d2b722d6544e2b4a348548861f8fafc27dfe65d5f302f5f",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "particles": 260,
+   "colors": 3,
+   "shape": "grid",
+   "params": 4,
+   "visible": 246
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "FX14",
+  "name": "Tua nhanh",
+  "group": "Kỹ xảo",
+  "kind": "fx",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/FX/FX14.js",
+  "size": 1094,
+  "sha256": "3bf814b706813c4a0421d3fe1221b1f5c9f1989acf6d9369c8634b3f6247ab04",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "particles": 300,
+   "colors": 3,
+   "shape": "ring",
+   "params": 4,
+   "visible": 281
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "FX15",
+  "name": "Nét vẽ thành vật thật",
+  "group": "Kỹ xảo",
+  "kind": "fx",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/FX/FX15.js",
+  "size": 1140,
+  "sha256": "50341488c93a7e4bf7ade7252df2c7e30071c1ddc1aa5c469cf0021b62fa3e93",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "particles": 260,
+   "colors": 3,
+   "shape": "grid",
+   "params": 4,
+   "visible": 242
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "FX16",
+  "name": "Lá rơi",
+  "group": "Kỹ xảo",
+  "kind": "fx",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/FX/FX16.js",
+  "size": 1088,
+  "sha256": "42dc3341f796cbff6f5f47ab5e179eaaf5e3da9cb6fe91c7ab50c5f3880463bd",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "particles": 340,
+   "colors": 4,
+   "shape": "rain",
+   "params": 4,
+   "visible": 315
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "FX17",
+  "name": "Gợn nước",
+  "group": "Kỹ xảo",
+  "kind": "fx",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/FX/FX17.js",
+  "size": 1114,
+  "sha256": "27b48d0d7495ea9b429a64eaebba9ab7388b73225ae7a90094719b038bde8e37",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "particles": 220,
+   "colors": 3,
+   "shape": "ring",
+   "params": 4,
+   "visible": 200
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "FX18",
+  "name": "Màn hình bật sáng",
+  "group": "Kỹ xảo",
+  "kind": "fx",
+  "dot": "AI225",
+  "episodes": [
+   225
+  ],
+  "path": "assets/FX/FX18.js",
+  "size": 1120,
+  "sha256": "5f59b5afb935592724e7849fec65aa0250d36719170b0d8caeb9efbbb6646125",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "particles": 300,
+   "colors": 3,
+   "shape": "ring",
+   "params": 4,
+   "visible": 287
   },
   "errors": [],
   "status": "PASS"
@@ -3586,6 +6269,399 @@
   "status": "PASS"
  },
  {
+  "id": "GT04",
+  "name": "Muse",
+  "group": "Giọng mẫu",
+  "kind": "voice",
+  "dot": "AI225",
+  "episodes": [
+   2,
+   3,
+   8,
+   13,
+   14,
+   15,
+   17,
+   18,
+   21,
+   23,
+   28,
+   33,
+   35,
+   36,
+   38,
+   43,
+   47,
+   48,
+   53,
+   55,
+   56,
+   58,
+   63,
+   64,
+   68,
+   71,
+   73,
+   75,
+   77,
+   78,
+   81,
+   83,
+   88,
+   89,
+   92,
+   93,
+   95,
+   96,
+   98,
+   103,
+   106,
+   108,
+   113,
+   118,
+   120,
+   121,
+   123,
+   128,
+   130,
+   131,
+   133,
+   138,
+   142,
+   143,
+   146,
+   148,
+   152,
+   153,
+   156,
+   158,
+   160,
+   163,
+   164,
+   167,
+   168,
+   171,
+   173,
+   177,
+   178,
+   181,
+   183,
+   185,
+   188,
+   189,
+   192,
+   193,
+   196,
+   198,
+   202,
+   203,
+   205,
+   206,
+   208,
+   213,
+   217,
+   218,
+   221,
+   223,
+   225,
+   227,
+   228,
+   231,
+   233,
+   235,
+   238,
+   239,
+   242,
+   243,
+   246,
+   248
+  ],
+  "path": "assets/GT/GT04.js",
+  "size": 119012,
+  "sha256": "322a832c6d1b7d45cebd550675df5eae62221258744901a03f795460ca21f258",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "rate": 16000,
+   "bits": 16,
+   "duration": 2.75325,
+   "peak": 0.719970703125,
+   "rms": 0.12417414975414913,
+   "clipRatio": 0,
+   "zcr": 0.11826931807863435
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "GT05",
+  "name": "Grok",
+  "group": "Giọng mẫu",
+  "kind": "voice",
+  "dot": "AI026",
+  "episodes": [
+   3,
+   4,
+   9,
+   11,
+   14,
+   19,
+   20,
+   22,
+   24,
+   26,
+   29,
+   34,
+   37,
+   39,
+   40,
+   41,
+   44,
+   49,
+   53,
+   54,
+   59,
+   60,
+   61,
+   64,
+   68,
+   69,
+   74,
+   78,
+   79,
+   80,
+   82,
+   84,
+   86,
+   89,
+   93,
+   94,
+   99,
+   100,
+   103,
+   104,
+   107,
+   109,
+   110,
+   111,
+   114,
+   118,
+   119,
+   122,
+   124,
+   129,
+   134,
+   136,
+   139,
+   144,
+   145,
+   147,
+   149,
+   154,
+   155,
+   157,
+   159,
+   161,
+   164,
+   168,
+   169,
+   172,
+   174,
+   175,
+   178,
+   179,
+   184,
+   186,
+   189,
+   193,
+   194,
+   195,
+   197,
+   199,
+   203,
+   204,
+   207,
+   209,
+   211,
+   214,
+   218,
+   219,
+   220,
+   222,
+   224,
+   228,
+   229,
+   232,
+   234,
+   236,
+   239,
+   243,
+   244,
+   245,
+   247,
+   249
+  ],
+  "path": "assets/GT/GT05.js",
+  "size": 106096,
+  "sha256": "77aa35591aad23079c3b0345f1b4638aa1c8a344d8b914a325f87089ea2b0333",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "rate": 16000,
+   "bits": 16,
+   "duration": 2.450375,
+   "peak": 0.719970703125,
+   "rms": 0.14337565041052258,
+   "clipRatio": 0,
+   "zcr": 0.03678008468091619
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "GT06",
+  "name": "Gemini",
+  "group": "Giọng mẫu",
+  "kind": "voice",
+  "dot": "AI225",
+  "episodes": [
+   5,
+   6,
+   7,
+   10,
+   13,
+   15,
+   16,
+   18,
+   19,
+   20,
+   25,
+   29,
+   30,
+   32,
+   33,
+   35,
+   38,
+   40,
+   42,
+   44,
+   45,
+   46,
+   48,
+   49,
+   50,
+   52,
+   54,
+   55,
+   57,
+   58,
+   59,
+   60,
+   62,
+   63,
+   65,
+   67,
+   69,
+   70,
+   72,
+   75,
+   80,
+   85,
+   90,
+   95,
+   97,
+   99,
+   100,
+   102,
+   104,
+   105,
+   108,
+   110,
+   113,
+   114,
+   115,
+   117,
+   120,
+   125,
+   127,
+   128,
+   130,
+   132,
+   134,
+   135,
+   139,
+   140,
+   143,
+   145,
+   150,
+   153,
+   155,
+   160,
+   165,
+   170,
+   174,
+   175,
+   179,
+   180,
+   182,
+   185,
+   190,
+   194,
+   195,
+   200,
+   205,
+   208,
+   209,
+   210,
+   213,
+   214,
+   215,
+   220,
+   225,
+   230,
+   234,
+   235,
+   240,
+   244,
+   245,
+   250
+  ],
+  "path": "assets/GT/GT06.js",
+  "size": 79040,
+  "sha256": "9064ca5e743ee14f0efd7195a6a7df29ca10885ab1536700344e5c427502a417",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "rate": 16000,
+   "bits": 16,
+   "duration": 1.8158125,
+   "peak": 0.719970703125,
+   "rms": 0.1321948763556028,
+   "clipRatio": 0,
+   "zcr": 0.0952741541321034
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
   "id": "GT07",
   "name": "Hắc Ước",
   "group": "Giọng mẫu",
@@ -3671,6 +6747,89 @@
   "status": "PASS"
  },
  {
+  "id": "GT11",
+  "name": "Lão Nuốt Vàng",
+  "group": "Giọng mẫu",
+  "kind": "voice",
+  "dot": "AI225",
+  "episodes": [
+   4,
+   9,
+   14,
+   15,
+   22,
+   27,
+   33,
+   37,
+   42,
+   62,
+   67,
+   71,
+   78,
+   84,
+   89,
+   90,
+   97,
+   101,
+   106,
+   109,
+   113,
+   119,
+   124,
+   126,
+   128,
+   134,
+   136,
+   144,
+   149,
+   157,
+   161,
+   164,
+   171,
+   175,
+   177,
+   183,
+   185,
+   193,
+   199,
+   202,
+   207,
+   211,
+   213,
+   223,
+   225,
+   228,
+   232,
+   240,
+   241,
+   244,
+   247,
+   248
+  ],
+  "path": "assets/GT/GT11.js",
+  "size": 66114,
+  "sha256": "e623cfcb358d045725cb7907bbe020f2cde163d5db4f87cc5324efc68912e84e",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "rate": 16000,
+   "bits": 16,
+   "duration": 1.5155625,
+   "peak": 0.719970703125,
+   "rms": 0.17287453391965332,
+   "clipRatio": 0,
+   "zcr": 0.07596189533589014
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
   "id": "GT12",
   "name": "Mít",
   "group": "Giọng mẫu",
@@ -3743,6 +6902,215 @@
    "rms": 0.11328465694994196,
    "clipRatio": 0,
    "zcr": 0.03185546875
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "GT14",
+  "name": "Cầu Đồng Bộ",
+  "group": "Giọng mẫu",
+  "kind": "voice",
+  "dot": "AI225",
+  "episodes": [
+   201,
+   202,
+   203,
+   204,
+   205,
+   206,
+   207,
+   208,
+   209,
+   210,
+   211,
+   212,
+   213,
+   214,
+   215,
+   216,
+   217,
+   218,
+   219,
+   220,
+   221,
+   222,
+   223,
+   224,
+   225,
+   226,
+   227,
+   228,
+   229,
+   230,
+   231,
+   232,
+   233,
+   234,
+   235,
+   236,
+   237,
+   238,
+   239,
+   240,
+   241,
+   242,
+   243,
+   244,
+   245,
+   246,
+   247,
+   248,
+   249,
+   250
+  ],
+  "path": "assets/GT/GT14.js",
+  "size": 71694,
+  "sha256": "6a238eb6188e0de2b0a2ee6347ad5af15c8a5d4b1663366c4ca12f4d2302135e",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "rate": 16000,
+   "bits": 16,
+   "duration": 1.6475,
+   "peak": 0.719970703125,
+   "rms": 0.14359752615705146,
+   "clipRatio": 0,
+   "zcr": 0.05485584218512898
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "GT15",
+  "name": "Khách nữ",
+  "group": "Giọng mẫu",
+  "kind": "voice",
+  "dot": "AI026",
+  "episodes": [
+   26
+  ],
+  "path": "assets/GT/GT15.js",
+  "size": 61039,
+  "sha256": "43ea86053a9e41a9829d4cdc2594f8407f41c4bdc1c95401ee60ef909b632eaa",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "rate": 16000,
+   "bits": 16,
+   "duration": 1.4035625,
+   "peak": 0.719970703125,
+   "rms": 0.1703258386670564,
+   "clipRatio": 0,
+   "zcr": 0.20216413590417243
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "GT16",
+  "name": "Khách nam",
+  "group": "Giọng mẫu",
+  "kind": "voice",
+  "dot": "AI026",
+  "episodes": [
+   26
+  ],
+  "path": "assets/GT/GT16.js",
+  "size": 49558,
+  "sha256": "5f3b49ee5768de628faf5ef4a82c661c63b1654fa4b3f798a7b18a2fbd9ae383",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "rate": 16000,
+   "bits": 16,
+   "duration": 1.1345625,
+   "peak": 0.719970703125,
+   "rms": 0.17544194874292096,
+   "clipRatio": 0,
+   "zcr": 0.048697185038285684
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "GT17",
+  "name": "Xe máy",
+  "group": "Giọng mẫu",
+  "kind": "voice",
+  "dot": "AI026",
+  "episodes": [
+   26
+  ],
+  "path": "assets/GT/GT17.js",
+  "size": 40011,
+  "sha256": "ff307133e205bf6a025e0f22d6926b0b87c8ede17dacf66eb83655fd8a9163f1",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "rate": 16000,
+   "bits": 16,
+   "duration": 0.91075,
+   "peak": 0.719970703125,
+   "rms": 0.13933092701668265,
+   "clipRatio": 0,
+   "zcr": 0.09195717814987647
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "GT18",
+  "name": "Khủng long",
+  "group": "Giọng mẫu",
+  "kind": "voice",
+  "dot": "AI026",
+  "episodes": [
+   26
+  ],
+  "path": "assets/GT/GT18.js",
+  "size": 113082,
+  "sha256": "876a9c92e5a3861d5ed082621a63c27bfa3d5d9283be1be732972e7e1c5a18fe",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "rate": 16000,
+   "bits": 16,
+   "duration": 2.622875,
+   "peak": 0.719970703125,
+   "rms": 0.1433828008551881,
+   "clipRatio": 0,
+   "zcr": 0.034694752895200874
   },
   "errors": [],
   "status": "PASS"
@@ -5122,6 +8490,405 @@
   "status": "PASS"
  },
  {
+  "id": "NV03",
+  "name": "Muse",
+  "group": "Nhân vật gốc",
+  "kind": "character",
+  "dot": "AI225",
+  "episodes": [
+   2,
+   3,
+   8,
+   13,
+   14,
+   15,
+   17,
+   18,
+   21,
+   23,
+   28,
+   33,
+   35,
+   36,
+   38,
+   43,
+   47,
+   48,
+   53,
+   55,
+   56,
+   58,
+   63,
+   64,
+   68,
+   71,
+   73,
+   75,
+   77,
+   78,
+   81,
+   83,
+   88,
+   89,
+   92,
+   93,
+   95,
+   96,
+   98,
+   103,
+   106,
+   108,
+   113,
+   118,
+   120,
+   121,
+   123,
+   128,
+   130,
+   131,
+   133,
+   138,
+   142,
+   143,
+   146,
+   148,
+   152,
+   153,
+   156,
+   158,
+   160,
+   163,
+   164,
+   167,
+   168,
+   171,
+   173,
+   177,
+   178,
+   181,
+   183,
+   185,
+   188,
+   189,
+   192,
+   193,
+   196,
+   198,
+   202,
+   203,
+   205,
+   206,
+   208,
+   213,
+   217,
+   218,
+   221,
+   223,
+   225,
+   227,
+   228,
+   231,
+   233,
+   235,
+   238,
+   239,
+   242,
+   243,
+   246,
+   248
+  ],
+  "path": "assets/NV/NV03.js",
+  "size": 9632,
+  "sha256": "e0a74bf1e7294ad6ad547b00ed2672f8a72f61b1e982617b2d498f024d420f9a",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 53,
+   "materials": 14,
+   "shapes": 7,
+   "coverage": 0.66,
+   "colorBuckets": 35,
+   "signature": "d2f338de",
+   "rigJoints": 22,
+   "states": 4,
+   "attach": 5
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "NV04",
+  "name": "Grok",
+  "group": "Nhân vật gốc",
+  "kind": "character",
+  "dot": "AI026",
+  "episodes": [
+   3,
+   4,
+   9,
+   11,
+   14,
+   19,
+   20,
+   22,
+   24,
+   26,
+   29,
+   34,
+   37,
+   39,
+   40,
+   41,
+   44,
+   49,
+   53,
+   54,
+   59,
+   60,
+   61,
+   64,
+   68,
+   69,
+   74,
+   78,
+   79,
+   80,
+   82,
+   84,
+   86,
+   89,
+   93,
+   94,
+   99,
+   100,
+   103,
+   104,
+   107,
+   109,
+   110,
+   111,
+   114,
+   118,
+   119,
+   122,
+   124,
+   129,
+   134,
+   136,
+   139,
+   144,
+   145,
+   147,
+   149,
+   154,
+   155,
+   157,
+   159,
+   161,
+   164,
+   168,
+   169,
+   172,
+   174,
+   175,
+   178,
+   179,
+   184,
+   186,
+   189,
+   193,
+   194,
+   195,
+   197,
+   199,
+   203,
+   204,
+   207,
+   209,
+   211,
+   214,
+   218,
+   219,
+   220,
+   222,
+   224,
+   228,
+   229,
+   232,
+   234,
+   236,
+   239,
+   243,
+   244,
+   245,
+   247,
+   249
+  ],
+  "path": "assets/NV/NV04.js",
+  "size": 8885,
+  "sha256": "f245505c50df76befd75e2b6ffb11f98d24b59938e558e8894a1d475f610e1cd",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 48,
+   "materials": 12,
+   "shapes": 7,
+   "coverage": 0.662,
+   "colorBuckets": 30,
+   "signature": "accbf529",
+   "rigJoints": 22,
+   "states": 4,
+   "attach": 5
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "NV05",
+  "name": "Gemini",
+  "group": "Nhân vật gốc",
+  "kind": "character",
+  "dot": "AI225",
+  "episodes": [
+   5,
+   6,
+   7,
+   10,
+   13,
+   15,
+   16,
+   18,
+   19,
+   20,
+   25,
+   29,
+   30,
+   32,
+   33,
+   35,
+   38,
+   40,
+   42,
+   44,
+   45,
+   46,
+   48,
+   49,
+   50,
+   52,
+   54,
+   55,
+   57,
+   58,
+   59,
+   60,
+   62,
+   63,
+   65,
+   67,
+   69,
+   70,
+   72,
+   75,
+   80,
+   85,
+   90,
+   95,
+   97,
+   99,
+   100,
+   102,
+   104,
+   105,
+   108,
+   110,
+   113,
+   114,
+   115,
+   117,
+   120,
+   125,
+   127,
+   128,
+   130,
+   132,
+   134,
+   135,
+   139,
+   140,
+   143,
+   145,
+   150,
+   153,
+   155,
+   160,
+   165,
+   170,
+   174,
+   175,
+   179,
+   180,
+   182,
+   185,
+   190,
+   194,
+   195,
+   200,
+   205,
+   208,
+   209,
+   210,
+   213,
+   214,
+   215,
+   220,
+   225,
+   230,
+   234,
+   235,
+   240,
+   244,
+   245,
+   250
+  ],
+  "path": "assets/NV/NV05.js",
+  "size": 9264,
+  "sha256": "d562fff14ef26f93480573574b7c84ad03e7ddf9dca3303631d7f777657f19cb",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 50,
+   "materials": 13,
+   "shapes": 7,
+   "coverage": 0.662,
+   "colorBuckets": 32,
+   "signature": "16cb8c7e",
+   "rigJoints": 22,
+   "states": 4,
+   "attach": 5
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
   "id": "NV06",
   "name": "Hắc Ước",
   "group": "Nhân vật gốc",
@@ -5198,9 +8965,94 @@
    "parts": 54,
    "materials": 17,
    "shapes": 9,
-   "coverage": 0.391,
+   "coverage": 0.39,
    "colorBuckets": 36,
    "signature": "fe0bb9c3",
+   "rigJoints": 22,
+   "states": 4,
+   "attach": 5
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "NV10",
+  "name": "Lão Nuốt Vàng",
+  "group": "Nhân vật gốc",
+  "kind": "character",
+  "dot": "AI225",
+  "episodes": [
+   4,
+   9,
+   14,
+   15,
+   22,
+   27,
+   33,
+   37,
+   42,
+   62,
+   67,
+   71,
+   78,
+   84,
+   89,
+   90,
+   97,
+   101,
+   106,
+   109,
+   113,
+   119,
+   124,
+   126,
+   128,
+   134,
+   136,
+   144,
+   149,
+   157,
+   161,
+   164,
+   171,
+   175,
+   177,
+   183,
+   185,
+   193,
+   199,
+   202,
+   207,
+   211,
+   213,
+   223,
+   225,
+   228,
+   232,
+   240,
+   241,
+   244,
+   247,
+   248
+  ],
+  "path": "assets/NV/NV10.js",
+  "size": 9487,
+  "sha256": "777dc50fba7b6e189734135d215cbab1fa3d501897e2eca4037cf23f9e80a070",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 53,
+   "materials": 14,
+   "shapes": 8,
+   "coverage": 0.384,
+   "colorBuckets": 36,
+   "signature": "31b4b4ad",
    "rigJoints": 22,
    "states": 4,
    "attach": 5
@@ -5452,6 +9304,241 @@
    "rigJoints": 0,
    "states": 3,
    "attach": 0
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "NĐ05",
+  "name": "Sàn đấu giá",
+  "group": "Bối cảnh",
+  "kind": "setting",
+  "dot": "AI225",
+  "episodes": [
+   4,
+   9,
+   14,
+   15,
+   22,
+   27,
+   33,
+   37,
+   42,
+   62,
+   67,
+   71,
+   78,
+   84,
+   89,
+   90,
+   97,
+   101,
+   106,
+   109,
+   113,
+   119,
+   124,
+   126,
+   128,
+   134,
+   136,
+   144,
+   149,
+   157,
+   161,
+   164,
+   171,
+   175,
+   177,
+   183,
+   185,
+   193,
+   199,
+   202,
+   207,
+   211,
+   213,
+   223,
+   225,
+   228,
+   232,
+   240,
+   244,
+   248
+  ],
+  "path": "assets/NĐ/NĐ05.js",
+  "size": 6781,
+  "sha256": "a63097052133abd73ab4491786f585b2c30765216aeadac4cfef42e2f242dd40",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 39,
+   "materials": 13,
+   "shapes": 7,
+   "coverage": 0.489,
+   "colorBuckets": 31,
+   "signature": "50b74ad1",
+   "rigJoints": 0,
+   "states": 3,
+   "attach": 0
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "VT05",
+  "name": "Khách nữ",
+  "group": "Vai bổ sung",
+  "kind": "character",
+  "dot": "AI026",
+  "episodes": [
+   26,
+   27,
+   35,
+   44,
+   131,
+   137,
+   150,
+   234
+  ],
+  "path": "assets/VT/VT05.js",
+  "size": 8797,
+  "sha256": "7a0e41c555fb7caa973fe4f177a8936921cb7ffe801c364dd17850d906755e92",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 50,
+   "materials": 12,
+   "shapes": 7,
+   "coverage": 0.665,
+   "colorBuckets": 31,
+   "signature": "cb105699",
+   "rigJoints": 22,
+   "states": 4,
+   "attach": 5
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "VT06",
+  "name": "Khách nam",
+  "group": "Vai bổ sung",
+  "kind": "character",
+  "dot": "AI026",
+  "episodes": [
+   26,
+   30,
+   31,
+   36,
+   80,
+   140,
+   234
+  ],
+  "path": "assets/VT/VT06.js",
+  "size": 8211,
+  "sha256": "63e344cab0deeb5f1ffb2a29286fdcc4ec667458601849e9b9df9110443b791e",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 46,
+   "materials": 12,
+   "shapes": 7,
+   "coverage": 0.662,
+   "colorBuckets": 28,
+   "signature": "c97b74df",
+   "rigJoints": 22,
+   "states": 4,
+   "attach": 5
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "VT07",
+  "name": "Bà bán nước",
+  "group": "Vai bổ sung",
+  "kind": "character",
+  "dot": "AI026",
+  "episodes": [
+   26,
+   29,
+   35
+  ],
+  "path": "assets/VT/VT07.js",
+  "size": 9094,
+  "sha256": "08e88a2cce0fcd70f0b59667be30cf6dca059e8f32ae3e60681dffa9032c8b60",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 52,
+   "materials": 14,
+   "shapes": 8,
+   "coverage": 0.654,
+   "colorBuckets": 37,
+   "signature": "5a1b8877",
+   "rigJoints": 22,
+   "states": 4,
+   "attach": 5
+  },
+  "errors": [],
+  "status": "PASS"
+ },
+ {
+  "id": "VT08",
+  "name": "Khủng long",
+  "group": "Vai bổ sung",
+  "kind": "character",
+  "dot": "AI026",
+  "episodes": [
+   26,
+   167
+  ],
+  "path": "assets/VT/VT08.js",
+  "size": 6511,
+  "sha256": "0b4a3e1f62b71f9e29ada6bea2ea102da8b0b7fa6269bcd38e1147667c3739ff",
+  "qa": 10,
+  "scores": {
+   "content": 2,
+   "quality": 2,
+   "function": 2,
+   "consistency": 2,
+   "reuse": 2
+  },
+  "metrics": {
+   "parts": 39,
+   "materials": 8,
+   "shapes": 4,
+   "coverage": 0.674,
+   "colorBuckets": 27,
+   "signature": "f5b8bbf2",
+   "rigJoints": 22,
+   "states": 4,
+   "attach": 5
   },
   "errors": [],
   "status": "PASS"
